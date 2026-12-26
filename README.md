@@ -14,9 +14,10 @@ Select **Install from zip file**, choose the repository ZIP, then open **Install
 
 Please report issues with your device model, system and add-on version. Kodi may automatically update add-ons from this repository. To review them first, disable automatic updates for those add-ons before refreshing.
 
-- [Emby Video Helper 10.1.2.1](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip) · Install NextGen first, then the helper for dynamic libraries. ISO playback on cloud mounts needs device testing.
-- [ELEC Boot Animation CE/LE · Project](https://github.com/JK0666/ELEC-Boot-Animation-Generator) · Excluded from repository installs due to repeated starts on CE.
-- [ELEC Boot Animation RK3588 / RK3588S 1.1.0](https://jk0666.github.io/repository.jk0666/script.elec.bootanimation.rk/script.elec.bootanimation.rk-1.1.0.zip) · One-boot playback on LibreELEC R2011 only. Other RK3588/S devices get diagnostics only. Cancel and remove the test service before uninstalling.
+- [Emby Video Helper](https://github.com/JK0666/Emby-NextGen-CE-LE) · [Download ZIP](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip) · **10.1.2.1** · Install NextGen first, then the helper for dynamic libraries. ISO playback on cloud mounts needs device testing.
+- [ELEC Boot Animation](https://github.com/JK0666/ELEC-Boot-Animation-Generator) · **[CE/LE ZIP](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/v1.1.0-rc7/script.elec.bootanimation-1.1.0.rc7.zip)** · **[RK3588 ZIP](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/rk-v1.1.0/script.elec.bootanimation.rk-1.1.0-RK3588-LE.zip)**
+  - CE/LE RC7 is a manual download only. The animation may start twice on CE.
+  - RK3588 / RK3588S 1.1.0 supports one-boot playback on LibreELEC R2011 only. Other models get diagnostics only. Remove the test service before uninstalling.
 
 - [ELEC HDMI Relink](https://github.com/JK0666/ELEC-HDMI-Relink) · [Download ZIP](https://jk0666.github.io/repository.jk0666/service.elec.hdmirelink/service.elec.hdmirelink-1.0.2.zip) · **1.0.2 Beta** for Intel LibreELEC. Helps recover persistent black screens after HDMI handshakes. Only read-only checks have passed on NUC11 Hades. Run the compatibility check on your device. Actual recovery remains unverified.
 
@@ -28,9 +29,10 @@ Please report issues with your device model, system and add-on version. Kodi may
 
 如遇问题，请反馈设备型号、系统和插件版本。Kodi 可能自动更新同一来源的插件。如需先审核，请在刷新前关闭对应插件的自动更新。
 
-- [Emby Video Helper 10.1.2.1](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)。先装 NextGen，再按提示安装本库的动态分库助手。云端挂载 ISO 实播待验证。
-- [ELEC Boot Animation CE/LE 通用版 · 项目主页](https://github.com/JK0666/ELEC-Boot-Animation-Generator)。CE 有重复起播问题，暂不提供仓库安装。
-- [ELEC Boot Animation RK3588 / RK3588S 1.1.0](https://jk0666.github.io/repository.jk0666/script.elec.bootanimation.rk/script.elec.bootanimation.rk-1.1.0.zip)。仅 LibreELEC R2011 可单次试播，其他 RK3588/S 仅供检测。卸载前请先取消并移除测试服务。
+- [Emby Video Helper](https://github.com/JK0666/Emby-NextGen-CE-LE) · [Download ZIP](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip) · **10.1.2.1**。先装 NextGen，再按提示安装本库的动态分库助手。云端挂载 ISO 实播待验证。
+- [ELEC Boot Animation](https://github.com/JK0666/ELEC-Boot-Animation-Generator) · **[CE/LE ZIP](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/v1.1.0-rc7/script.elec.bootanimation-1.1.0.rc7.zip)** · **[RK3588 ZIP](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/rk-v1.1.0/script.elec.bootanimation.rk-1.1.0-RK3588-LE.zip)**
+  - CE/LE RC7 仅供手动下载，CE 可能重复起播。
+  - RK3588 / RK3588S 1.1.0 仅限 LibreELEC R2011 单次试播，其他机型仅检测。卸载前请先取消并移除试播服务。
 
 [ELEC HDMI Relink 1.0.2 测试版](https://jk0666.github.io/repository.jk0666/service.elec.hdmirelink/service.elec.hdmirelink-1.0.2.zip) 适用于 Intel LibreELEC，尝试改善 HDMI 重新握手后持续黑屏问题。NUC11 Hades 仅通过只读接口检测，实际恢复效果待验证。请在停止播放后运行插件，选择「兼容性檢查」。
 
