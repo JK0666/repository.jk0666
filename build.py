@@ -77,7 +77,7 @@ def metadata(a, out):
              "只限 LibreELEC R2011 單次試播，其他 RK3588／S 僅供檢測。", "仅限 LibreELEC R2011 单次试播，其他 RK3588／S 仅供检测。"]
     }
     if aid in updates:
-        labels = ["Trial","測試版","测试版"] if aid == RK else ["Candidate","候選版","候选版"]
+        labels = ["Trial","測試版","测试版"] if aid == RK else ["Release","正式版","正式版"]
         localized(m, "description", ["", "", ""])
         localized(m, "news", updates[aid])
         for lang, label, note in zip(LANGS, labels, updates[aid]):
