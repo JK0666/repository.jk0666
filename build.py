@@ -17,7 +17,7 @@ HUD = "service.le.monitor"
 RELINK = "service.elec.hdmirelink"
 VIDEO = "plugin.video.emby-next-gen"
 RK = "script.elec.bootanimation.rk"
-EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK}
+EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK, "script.elec.bootanimation"}
 RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4"}, HUD: {"1.4.0", "1.4.3", "1.4.3.1"}}
 
 
@@ -73,6 +73,8 @@ def metadata(a, out):
                "先装 NextGen，再按提示安装 Video Helper。云端 ISO 实播待验。"],
         HUD: ["RK3588/S telemetry and diagnostics. An asterisk marks estimates.",
               "更新 RK3588／S 監測及診斷，星號表示估算值。", "更新 RK3588／S 监测及诊断，星号表示估算值。"],
+        "script.elec.bootanimation": ["CE static splash and single playback. Reapply older CE animations after upgrading.",
+            "CE 靜態過場後單次播放，舊版動畫升級後需重新套用。", "CE 静态过场后单次播放，旧版动画升级后需重新应用。"],
         RK: ["One boot on LibreELEC R2011 only. Other RK3588/S devices get diagnostics only.",
              "只限 LibreELEC R2011 單次試播，其他 RK3588／S 僅供檢測。", "仅限 LibreELEC R2011 单次试播，其他 RK3588／S 仅供检测。"]
     }
