@@ -12,11 +12,15 @@ Select **Install from zip file**, choose the repository ZIP, then open **Install
 
 ## Add-ons and release notes
 
+- [ELEC HDMI Relink](https://github.com/JK0666/ELEC-HDMI-Relink) · **1.0.2 Beta** for Intel LibreELEC. Helps recover persistent black screens after HDMI handshakes. Only read-only checks have passed on NUC11 Hades. Run the compatibility check on your device. Actual recovery remains unverified.
+
 - [Emby NextGen CE/LE](https://github.com/JK0666/Emby-NextGen-CE-LE) · **12.5.5.1 candidate**. Unofficial patch of quickmic’s [12.5.5 beta](https://github.com/MediaBrowser/plugin.video.emby). Background library cover refresh, transparent logo fallback and episode source selection on LibreELEC. CoreELEC validation pending. Shares the upstream add-on ID. Review your preferred update source before switching.
 - [Roon Remote for Kodi](https://github.com/JK0666/Roon-Remote-for-Kodi) · **0.2.2**. LibreELEC with Python 3.10+ and Roon Server. Improved 4K interface and playlists. The public build replaces private defaults with local settings. Enter the server LAN IPv4 address and approve the extension in Roon. For optional Harmony volume control, set the hub address, device ID and exact zone name or ID. Use a unique zone. Restart Kodi after changing servers.
 - [ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote) · **1.4.0**. Listed as **ELEC Hud Monitor**. Open the Kodi device address on port 8766 from a trusted LAN. Do not expose this port to the internet. Includes Harmony controls and revised hardware meters. Bundled spectrum support targets CoreELEC 21 ARMv7 and LibreELEC 22 x86-64 only.
 
 ## 简体中文
+
+**ELEC HDMI Relink 1.0.2 测试版** 适用于 Intel LibreELEC，尝试改善 HDMI 重新握手后持续黑屏问题。NUC11 Hades 仅通过只读接口检测，实际恢复效果待验证。请在停止播放后运行插件，选择「兼容性檢查」。
 
 在 Kodi 文件管理器中添加上述地址。仅在信任此软件源时启用未知来源。选择「从 ZIP 文件安装」，安装软件源后进入「从库安装 → JK0666 Repository」。选择本库作为安装来源，并开启 Kodi 及各插件的自动更新。已从其他来源安装的插件可能需要在「版本」中手动选择本库。同版本切换来源需手动重装，请先备份设置。
 

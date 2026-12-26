@@ -14,7 +14,8 @@ LANGS = ["en_GB", "zh_TW", "zh_CN"]
 EMBY = "plugin.service.emby-next-gen"
 ROON = "plugin.audio.roon"
 HUD = "service.le.monitor"
-EXPECTED = {RID, EMBY, ROON, HUD}
+RELINK = "service.elec.hdmirelink"
+EXPECTED = {RID, EMBY, ROON, HUD, RELINK}
 
 
 def valid(ok, msg):
@@ -47,6 +48,17 @@ def metadata(a, out):
     aid = a.get("id")
     m = a.find("extension[@point='xbmc.addon.metadata']")
     valid(m is not None, aid)
+    if aid == RELINK and a.get("version") == "1.0.2":
+        a.set("name", "ELEC HDMI Relink (Beta)")
+        labels = {"en_GB": "Beta", "zh_TW": "測試版", "zh_CN": "测试版"}
+        for item in m:
+            lang = item.get("lang")
+            if lang in labels and item.tag in ("summary", "description"):
+                item.text = labels[lang] + " · " + (item.text or "")
+        localized(m, "news", [
+            "Beta for Intel LibreELEC. Read-only checks on NUC11 Hades. Run the compatibility check before use.",
+            "Intel LibreELEC 測試版。NUC11 Hades 已通過只讀檢查，請自行執行兼容性檢查。實際黑屏恢復仍待驗證。",
+            "Intel LibreELEC 测试版。NUC11 Hades 已通过只读检查，请自行运行兼容性检查。实际黑屏恢复仍待验证。"])
     if aid == EMBY:
         localized(m, "summary", ["Unofficial Emby NextGen for CoreELEC and LibreELEC",
             "Emby NextGen 非官方 CE／LE 版本","Emby NextGen 非官方 CE／LE 版本"])
