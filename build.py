@@ -15,7 +15,10 @@ EMBY = "plugin.service.emby-next-gen"
 ROON = "plugin.audio.roon"
 HUD = "service.le.monitor"
 RELINK = "service.elec.hdmirelink"
-EXPECTED = {RID, EMBY, ROON, HUD, RELINK}
+VIDEO = "plugin.video.emby-next-gen"
+RK = "script.elec.bootanimation.rk"
+EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK}
+RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4"}, HUD: {"1.4.0", "1.4.3", "1.4.3.1"}}
 
 
 def valid(ok, msg):
@@ -59,15 +62,30 @@ def metadata(a, out):
             "Beta for Intel LibreELEC. Read-only checks on NUC11 Hades. Run the compatibility check before use.",
             "Intel LibreELEC 測試版。NUC11 Hades 已通過只讀檢查，請自行執行兼容性檢查。實際黑屏恢復仍待驗證。",
             "Intel LibreELEC 测试版。NUC11 Hades 已通过只读检查，请自行运行兼容性检查。实际黑屏恢复仍待验证。"])
+    if aid == VIDEO:
+        localized(m, "summary", ["Video Helper for Emby dynamic libraries", "Emby 動態分庫助手", "Emby 动态分库助手"])
+        localized(m, "description", ["Install Emby NextGen first.", "請先安裝 Emby NextGen。", "请先安装 Emby NextGen。"])
     if aid == EMBY:
-        localized(m, "summary", ["Unofficial Emby NextGen for CoreELEC and LibreELEC",
-            "Emby NextGen 非官方 CE／LE 版本","Emby NextGen 非官方 CE／LE 版本"])
-        if a.get("version") == "12.5.5.1":
-            texts = ["Candidate based on 12.5.5 beta. Background library covers, ClearLogo fallback and episode source selection on LibreELEC. CoreELEC validation pending.",
-                     "基於 12.5.5 Beta 的候選版。改進背景分庫封面同步、透明標誌回退及 LE 劇集選源。CE 尚待驗收。",
-                     "基于 12.5.5 Beta 的候选版。改进后台分库封面同步、透明标志回退及 LE 剧集选源。CE 尚待验收。"]
-            localized(m, "description", texts)
-            localized(m, "news", texts)
+        localized(m, "summary", ["Emby NextGen for CE/LE", "Emby NextGen 非官方 CE／LE 版", "Emby NextGen 非官方 CE／LE 版"])
+    updates = {
+        EMBY: ["Install NextGen first, then Video Helper. Cloud ISO playback needs testing.",
+               "先裝 NextGen，再按提示安裝 Video Helper。雲端 ISO 實播待驗。",
+               "先装 NextGen，再按提示安装 Video Helper。云端 ISO 实播待验。"],
+        HUD: ["RK3588/S telemetry and diagnostics. An asterisk marks estimates.",
+              "更新 RK3588／S 監測及診斷，星號表示估算值。", "更新 RK3588／S 监测及诊断，星号表示估算值。"],
+        RK: ["One boot on LibreELEC R2011 only. Other RK3588/S devices get diagnostics only.",
+             "只限 LibreELEC R2011 單次試播，其他 RK3588／S 僅供檢測。", "仅限 LibreELEC R2011 单次试播，其他 RK3588／S 仅供检测。"]
+    }
+    if aid in updates:
+        labels = ["Trial","測試版","测试版"] if aid == RK else ["Candidate","候選版","候选版"]
+        localized(m, "description", ["", "", ""])
+        localized(m, "news", updates[aid])
+        for lang, label, note in zip(LANGS, labels, updates[aid]):
+            desc = m.find(f"description[@lang='{lang}']")
+            desc.text = (label + " · " + note + "\n" + (desc.text or "")).strip()
+            summary = m.find(f"summary[@lang='{lang}']")
+            if summary is not None:
+                summary.text = label + " · " + (summary.text or "")
     if aid == ROON and a.get("version") == "0.2.2":
         notes = ["Set the Roon Server LAN IPv4 address first. Requires Python 3.10+ on LibreELEC. Improved 4K interface, playlists and optional Harmony volume control.",
                  "請先設定 Roon Server 內網 IPv4 位址。適用於 LibreELEC，需 Python 3.10+。改進 4K 介面、播放清單及選用的 Harmony 音量控制。",
@@ -93,7 +111,8 @@ def build(out):
             [manifest] = [n for n in names if n.endswith("/addon.xml") and n.count("/")==1]
             a = ET.fromstring(z.read(manifest))
             aid, v = a.attrib["id"], a.attrib["version"]
-            valid(aid in EXPECTED and aid not in seen and re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v),src)
+            valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or (aid, v) == (RK, "1.1.0~rc9"), src)
             valid(src.name == f"{aid}-{v}.zip",src)
             seen.add(aid)
             for entry in z.infolist():
