@@ -77,7 +77,7 @@ def metadata(a, out):
              "只限 LibreELEC R2011 單次試播，其他 RK3588／S 僅供檢測。", "仅限 LibreELEC R2011 单次试播，其他 RK3588／S 仅供检测。"]
     }
     if aid in updates:
-        labels = ["Trial","測試版","测试版"] if aid == RK else ["Release","正式版","正式版"]
+        labels = ["Release","正式版","正式版"]
         localized(m, "description", ["", "", ""])
         localized(m, "news", updates[aid])
         for lang, label, note in zip(LANGS, labels, updates[aid]):
@@ -112,7 +112,7 @@ def build(out):
             a = ET.fromstring(z.read(manifest))
             aid, v = a.attrib["id"], a.attrib["version"]
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or (aid, v) == (RK, "1.1.0~rc9"), src)
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v), src)
             valid(src.name == f"{aid}-{v}.zip",src)
             seen.add(aid)
             for entry in z.infolist():
