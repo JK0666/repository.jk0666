@@ -2,59 +2,19 @@
 
 **v1.0.0 · CoreELEC / LibreELEC**
 
-在 Kodi 安裝一次軟件庫，即可選擇插件並接收更新。
+Install this repository once to browse add-ons and receive updates in Kodi.
 
-[插件庫 · Add-ons](https://jk0666.github.io/repository.jk0666/)
+[Add-ons](https://jk0666.github.io/repository.jk0666/)
 
-## 下載 · Download
+## Download
 
-**[安裝軟件庫 · Get repository ↓](https://jk0666.github.io/repository.jk0666/repository.jk0666-1.0.0.zip)** · [SHA-256](https://jk0666.github.io/repository.jk0666/repository.jk0666-1.0.0.zip.sha256)
+**[Get repository ↓](https://jk0666.github.io/repository.jk0666/repository.jk0666-1.0.0.zip)** · [SHA-256](https://jk0666.github.io/repository.jk0666/repository.jk0666-1.0.0.zip.sha256)
 
-Kodi 檔案管理員 · File manager source
+Kodi file manager source
 
 ```text
 https://jk0666.github.io/repository.jk0666/
 ```
-
-## 影音播放 · Media
-
-**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.4.3.2  
-[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)
-
-**[Emby NextGen](https://github.com/JK0666/Emby-NextGen-CE-LE)** · 12.5.5.5  
-[主服務 · Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.5.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
-
-**[Roon Remote for Kodi](https://github.com/JK0666/Roon-Remote-for-Kodi)** · 0.2.2  
-[LibreELEC ↓](https://jk0666.github.io/repository.jk0666/plugin.audio.roon/plugin.audio.roon-0.2.2.zip)
-
-## 系統工具 · System tools
-
-**[ELEC HDMI Relink](https://github.com/JK0666/ELEC-HDMI-Relink)** · 1.0.2 Beta  
-[Intel LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.elec.hdmirelink/service.elec.hdmirelink-1.0.2.zip)
-
-**[ELEC Boot Animation](https://github.com/JK0666/ELEC-Boot-Animation-Generator)** · 1.1.0  
-[CE / LE ↓](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/v1.1.0/script.elec.bootanimation-1.1.0.zip) · [RK3588 ↓](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/rk-v1.1.0/script.elec.bootanimation.rk-1.1.0-RK3588-LE.zip)
-
-## 使用指南 · Setup
-
-<details open>
-<summary><strong>繁體中文</strong></summary>
-
-1. 下載軟件庫，或在 Kodi 檔案管理員加入上方網址。只為信任的來源啟用「未知來源」。
-2. 選擇「從 ZIP 檔案安裝」，選取 repository.jk0666 安裝包，再到「從庫安裝 → JK0666 Repository」選擇插件。
-3. 切換來源前請備份設定，在「版本」選取本庫。同版本切換來源須手動重裝。自動更新需在 Kodi 和插件中啟用。如需先審核，請在重新整理前關閉相關插件的自動更新。
-
-### 插件提示
-
-- **HUD** · 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
-- **Emby** · 先裝主服務，再裝 Video Helper 瀏覽動態分庫。基於 quickmic 12.5.5 Beta，與官方共用 ID。保留透明標誌、背景更新封面，改善 LE 劇集選源。CE 驗收及網盤掛載 ISO 實播待確認。
-- **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
-- **HDMI Relink** · 停止播放後先做相容性檢查。NUC11 Hades 僅通過只讀檢查，實際黑屏恢復未驗證。
-- **開機動畫** · 相容 CE 裝置會先顯示靜態圖，再播放一次。升級後請重新套用舊動畫。RK3588/S 僅 LE R2011 可單次試播，其他機型只供檢測。解除安裝前請移除試播服務。
-
-回報問題時請提供機型、系統及插件版本。
-
-</details>
 
 <details>
 <summary><strong>简体中文</strong></summary>
@@ -76,13 +36,52 @@ https://jk0666.github.io/repository.jk0666/
 </details>
 
 <details>
-<summary><strong>English</strong></summary>
+<summary><strong>繁體中文</strong></summary>
+
+在 Kodi 安裝一次軟件庫，即可選擇插件並接收更新。
+
+1. 下載軟件庫，或在 Kodi 檔案管理員加入上方網址。只為信任的來源啟用「未知來源」。
+2. 選擇「從 ZIP 檔案安裝」，選取 repository.jk0666 安裝包，再到「從庫安裝 → JK0666 Repository」選擇插件。
+3. 切換來源前請備份設定，在「版本」選取本庫。同版本切換來源須手動重裝。自動更新需在 Kodi 和插件中啟用。如需先審核，請在重新整理前關閉相關插件的自動更新。
+
+### 插件提示
+
+- **HUD** · 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
+- **Emby** · 先裝主服務，再裝 Video Helper 瀏覽動態分庫。基於 quickmic 12.5.5 Beta，與官方共用 ID。保留透明標誌、背景更新封面，改善 LE 劇集選源。CE 驗收及網盤掛載 ISO 實播待確認。
+- **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
+- **HDMI Relink** · 停止播放後先做相容性檢查。NUC11 Hades 僅通過只讀檢查，實際黑屏恢復未驗證。
+- **開機動畫** · 相容 CE 裝置會先顯示靜態圖，再播放一次。升級後請重新套用舊動畫。RK3588/S 僅 LE R2011 可單次試播，其他機型只供檢測。解除安裝前請移除試播服務。
+
+回報問題時請提供機型、系統及插件版本。
+
+</details>
+
+## Setup
 
 1. Download the repository or add the address above in Kodi’s file manager. Enable unknown sources only for repositories you trust.
 2. Choose **Install from zip file**, select the repository.jk0666 package, then choose **Install from repository → JK0666 Repository**.
 3. Back up settings before switching sources. Select this repository under **Versions** and reinstall manually to switch at the same version. Enable auto-updates in Kodi and for individual add-ons. To review updates first, disable them before refreshing.
 
-### Add-on notes
+## Media
+
+**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.4.3.2  
+[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)
+
+**[Emby NextGen](https://github.com/JK0666/Emby-NextGen-CE-LE)** · 12.5.5.5  
+[Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.5.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
+
+**[Roon Remote for Kodi](https://github.com/JK0666/Roon-Remote-for-Kodi)** · 0.2.2  
+[LibreELEC ↓](https://jk0666.github.io/repository.jk0666/plugin.audio.roon/plugin.audio.roon-0.2.2.zip)
+
+## System tools
+
+**[ELEC HDMI Relink](https://github.com/JK0666/ELEC-HDMI-Relink)** · 1.0.2 Beta  
+[Intel LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.elec.hdmirelink/service.elec.hdmirelink-1.0.2.zip)
+
+**[ELEC Boot Animation](https://github.com/JK0666/ELEC-Boot-Animation-Generator)** · 1.1.0  
+[CE / LE ↓](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/v1.1.0/script.elec.bootanimation-1.1.0.zip) · [RK3588 ↓](https://github.com/JK0666/ELEC-Boot-Animation-Generator/releases/download/rk-v1.1.0/script.elec.bootanimation.rk-1.1.0-RK3588-LE.zip)
+
+## Add-on notes
 
 - **HUD** · Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
 - **Emby** · Install the service before Video Helper for dynamic libraries. This unofficial build shares the ID of [quickmic’s upstream project](https://github.com/MediaBrowser/plugin.video.emby) and builds on 12.5.5 beta. It updates covers in the background, preserves transparent logos and improves LE episode selection. CE validation and cloud-mounted ISO playback are pending.
@@ -92,10 +91,8 @@ https://jk0666.github.io/repository.jk0666/
 
 Include your device model, system version and add-on version in issue reports.
 
-</details>
-
 <details>
-<summary><strong>維護者說明 · Publishing</strong></summary>
+<summary><strong>Publishing</strong></summary>
 
 Replace the old ZIP in `packages/` with a reviewed package named `<addon-id>-<version>.zip`. Increment the version in its manifest. Keep one package per ID. Run `python3 build.py` in a clean checkout. A push to main rebuilds the index, SHA-256 files, artwork and installer, then publishes to GitHub Pages. A failed build leaves the previous site in place. Kodi checks the index periodically. Updates require a newer compatible version.
 
@@ -103,6 +100,6 @@ Replace the old ZIP in `packages/` with a reviewed package named `<addon-id>-<ve
 
 ---
 
-[返回插件庫 · All add-ons](https://jk0666.github.io/repository.jk0666/) · [專案首頁 · Profile](https://jk0666.github.io/repository.jk0666/Profile.html)
+[All add-ons](https://jk0666.github.io/repository.jk0666/) · [Project index](https://jk0666.github.io/repository.jk0666/Profile.html)
 
 Maintained by JK0666. Independent distribution. Original authors and licence notices are retained inside the packages. The Emby ZIP includes its Python source, GPL v2 licence and changelog. Roon and HUD include third-party notices. No additional licence is granted for third-party artwork or trademarks.
