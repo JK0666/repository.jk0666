@@ -179,10 +179,6 @@
     "推荐版",
     "Recommended"
   ],
-  "Roon 完整版　v1.4.3.2": [
-    "Roon 完整版　v1.4.3.2",
-    "Full edition with Roon · v1.4.3.2"
-  ],
   "用手機即時查看幀率、掉幀和緩衝狀況。看電影時，毋須長開 Hades 畫面上的資訊欄（OSD），減少 GPU 額外負擔。": [
     "用手机实时查看帧率、掉帧和缓冲情况。看电影时，无需一直打开 Hades 的屏幕信息栏（OSD），减轻 GPU 的额外负担。",
     "Check frame rate, dropped frames and buffering on your phone. Leave the Hades on-screen display (OSD) off while watching to reduce GPU overhead."
@@ -414,5 +410,81 @@
   "下載 RK3588 版": [
     "下载 RK3588 版",
     "Download RK3588"
+  ],
+  "版本更新": [
+    "版本更新",
+    "What’s new"
+  ],
+  "Hades 3.0 畫質調校：播放時可用手機即時切換超分演算法。": [
+    "Hades 3.0 画质调节：播放时可用手机实时切换超分算法。",
+    "On Hades 3.0, switch upscaling algorithms from your phone during playback."
+  ],
+  "Dolby Vision 可提亮暗部，或用「比母帶更亮」加亮高光及中間調。": [
+    "Dolby Vision 可提亮暗部，或用「比母带更亮」提亮高光和中间调。",
+    "For Dolby Vision, lift shadows or boost highlights alone or together with midtones."
+  ],
+  "HDR10 可調整映射亮度及高光細節，直通時不生效。": [
+    "HDR10 可调整映射亮度及高光细节，直通时不生效。",
+    "Adjust HDR10 tone mapping brightness and highlight detail when Hades handles tone mapping. These controls do not affect passthrough."
+  ],
+  "新增功耗讀數及搜尋記錄，改善掉幀與跳幀統計。": [
+    "新增功耗读数及搜索记录，改进掉帧与跳帧统计。",
+    "View power readings and recent searches, with improved dropped and skipped frame counts."
+  ],
+  "分庫清單為空時自動重試一次，並提示安裝缺少的 Video Helper。": [
+    "分库列表为空时自动重试一次，并提示安装缺少的 Video Helper。",
+    "Retries an empty library list once and prompts you to install Video Helper if missing."
+  ],
+  "HTTP STRM 可辨識影片副檔名。Kodi 無法讀取伺服器本機路徑時，插件模式可改用 Emby 原始串流播放 ISO。": [
+    "HTTP STRM 可识别视频扩展名。Kodi 无法读取服务器本地路径时，插件模式可改用 Emby 原始串流播放 ISO。",
+    "Detects video extensions in HTTP STRM links. In add-on mode, ISO playback can use the original Emby stream if Kodi cannot access the server’s local path."
+  ],
+  "改善多版本原盤選源，網盤掛載 ISO 實播仍待驗證。": [
+    "改进多版本原盘选源，网盘挂载 ISO 实播仍待验证。",
+    "Improves source selection for multi-version disc images. Playback from cloud-mounted ISOs remains unverified."
+  ],
+  "改善 4K 介面及播放清單瀏覽。": [
+    "优化 4K 界面及播放列表浏览。",
+    "Improves the 4K interface and playlist browsing."
+  ],
+  "配合 Harmony Hub，可長按調節 Naim Supernait 音量或切換靜音。": [
+    "配合 Harmony Hub，可长按调节 Naim Supernait 音量或切换静音。",
+    "With Harmony Hub, press and hold to adjust Naim Supernait volume or toggle mute."
+  ],
+  "喚醒、重新接駁螢幕或退出播放後檢查 HDMI 狀態。播放期間不切換輸出。": [
+    "唤醒、重新连接屏幕或退出播放后检查 HDMI 状态。播放期间不切换输出。",
+    "Checks HDMI after resume, display reconnection or playback exit. Mode switching is skipped during playback."
+  ],
+  "若異常持續，會嘗試切換至同解像度的 24 Hz 再返回桌面。NUC11 Hades 僅通過只讀檢查。": [
+    "若异常持续，会尝试切换至相同分辨率的 24 Hz 再返回桌面。NUC11 Hades 仅通过只读检查。",
+    "If errors persist, the add-on tries 24 Hz at the same resolution and restores the desktop. Only read-only checks have passed on NUC11 Hades."
+  ],
+  "CoreELEC 先顯示靜態圖，再播放一次動畫，保留尾幀至 Kodi 接管。升級後請重新套用舊動畫。": [
+    "CoreELEC 先显示静态图，再播放一次动画，保留尾帧直到 Kodi 接管。升级后请重新应用旧动画。",
+    "On compatible CoreELEC devices, a still appears first, then the clip plays once and holds the last frame until Kodi takes over. Reapply older animations after upgrading."
+  ],
+  "RK3588／RK3588S 可先做相容性檢測。僅 LibreELEC R2011 支援下次開機試播一次。": [
+    "RK3588／RK3588S 可先做兼容性检测。仅 LibreELEC R2011 支持下次开机试播一次。",
+    "Run the compatibility check on RK3588 or RK3588S. Only LibreELEC R2011 supports a one-time trial at the next boot."
+  ],
+  "Hades 3.0 適配版　v1.5.0": [
+    "Hades 3.0 适配版　v1.5.0",
+    "Hades 3.0 support · v1.5.0"
+  ],
+  "Roon 完整版": [
+    "Roon 完整版",
+    "Full edition with Roon"
+  ],
+  "下載舊版": [
+    "下载旧版",
+    "Download v1.4.3.2"
+  ],
+  "支援媒體庫及 Roon 遙控。": [
+    "支持媒体库及 Roon 遥控。",
+    "Includes the media library and Roon controls."
+  ],
+  "DV 及 HDR10 設定確認後，於下次播放生效。": [
+    "DV 和 HDR10 设置确认后，下次播放生效。",
+    "Confirmed DV and HDR10 changes take effect on the next playback."
   ]
 }

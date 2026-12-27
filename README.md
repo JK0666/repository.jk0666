@@ -25,7 +25,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 在 Kodi 中显示为 ELEC Hud Monitor。仅限可信局域网的 8766 端口，切勿对外开放。支持 Harmony 和硬件监控。内置频谱仅适用于 CE 21 ARMv7 和 LE 22 x86-64。
+- **HUD** · Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与高光细节在确认后于下次播放生效。HDR10 直通不受影响。媒体库、Emby 和 Roon 各保留最近五个不同的搜索词。 在 Kodi 中显示为 ELEC Hud Monitor。仅限可信局域网的 8766 端口，切勿对外开放。支持 Harmony 和硬件监控。内置频谱仅适用于 CE 21 ARMv7 和 LE 22 x86-64。
 - **Emby** · 先装主服务，再装 Video Helper 浏览动态分库。基于 quickmic 12.5.5 Beta，与官方共用 ID。保留透明标志，后台更新封面，改善 LE 剧集选源。CE 验收及网盘挂载 ISO 实播待确认。
 - **Roon** · 4K 界面及播放列表需 LE、Python 3.10+ 和 Roon Server。填写服务器局域网 IPv4 并在 Roon 授权，更换后重启 Kodi。使用 Harmony 时填写 Hub 地址、设备 ID 及唯一音区名称或 ID。
 - **HDMI Relink** · 停止播放后先做兼容性检查。NUC11 Hades 仅通过只读检查，实际黑屏恢复未验证。
@@ -46,7 +46,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
+- **HUD** · Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與高光細節在確認後於下次播放生效。HDR10 直通不受影響。媒體庫、Emby 及 Roon 各保留最近五個不同的搜尋詞。 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
 - **Emby** · 先裝主服務，再裝 Video Helper 瀏覽動態分庫。基於 quickmic 12.5.5 Beta，與官方共用 ID。保留透明標誌、背景更新封面，改善 LE 劇集選源。CE 驗收及網盤掛載 ISO 實播待確認。
 - **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
 - **HDMI Relink** · 停止播放後先做相容性檢查。NUC11 Hades 僅通過只讀檢查，實際黑屏恢復未驗證。
@@ -64,8 +64,8 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Media
 
-**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.4.3.2  
-[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)
+**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.5.0<br>
+[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.0.zip)
 
 **[Emby NextGen](https://github.com/JK0666/Emby-NextGen-CE-LE)** · 12.5.5.5  
 [Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.5.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
@@ -83,7 +83,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Add-on notes
 
-- **HUD** · Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
+- **HUD** · On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights or HDR10 brightness and highlight detail for the next playback. HDR10 passthrough bypasses mapping. Library, Emby and Roon each remember the last five distinct searches. Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
 - **Emby** · Install the service before Video Helper for dynamic libraries. This unofficial build shares the ID of [quickmic’s upstream project](https://github.com/MediaBrowser/plugin.video.emby) and builds on 12.5.5 beta. It updates covers in the background, preserves transparent logos and improves LE episode selection. CE validation and cloud-mounted ISO playback are pending.
 - **Roon** · The 4K interface and playlists require LE, Python 3.10+ and Roon Server. Configure your own server LAN IPv4 and approve the extension in Roon. Restart Kodi after switching servers. Harmony needs a hub address, device ID and unique zone name or ID.
 - **HDMI Relink** · Stop playback and check compatibility. Only read-only checks passed on NUC11 Hades. Black screen recovery remains unverified.

@@ -19,7 +19,7 @@ RELINK = "service.elec.hdmirelink"
 VIDEO = "plugin.video.emby-next-gen"
 RK = "script.elec.bootanimation.rk"
 EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK, "script.elec.bootanimation"}
-RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4"}, HUD: {"1.4.0", "1.4.3", "1.4.3.1"}}
+RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4"}, HUD: {"1.4.3.2", "1.4.0", "1.4.3", "1.4.3.1"}}
 
 
 def valid(ok, msg):
@@ -72,8 +72,7 @@ def metadata(a, out):
         EMBY: ["Install NextGen first, then Video Helper. Cloud ISO playback needs testing.",
                "先裝 NextGen，再按提示安裝 Video Helper。雲端 ISO 實播待驗。",
                "先装 NextGen，再按提示安装 Video Helper。云端 ISO 实播待验。"],
-        HUD: ["RK3588/S telemetry and diagnostics. An asterisk marks estimates.",
-              "更新 RK3588／S 監測及診斷，星號表示估算值。", "更新 RK3588／S 监测及诊断，星号表示估算值。"],
+        HUD: [a.findtext(f".//news[@lang='{lang}']") for lang in ("en_GB", "zh_TW", "zh_CN")],
         "script.elec.bootanimation": ["CE static splash and single playback. Reapply older CE animations after upgrading.",
             "CE 靜態過場後單次播放，舊版動畫升級後需重新套用。", "CE 静态过场后单次播放，旧版动画升级后需重新应用。"],
         RK: ["One boot on LibreELEC R2011 only. Other RK3588/S devices get diagnostics only.",
@@ -152,6 +151,10 @@ def build(out):
                 installer = src.name
             metadata(a, out)
             index.append(a)
+    # Preserve the original download URL without indexing a second HUD version.
+    previous = "service.le.monitor-1.4.3.2.zip"
+    put(out/HUD/previous, (ROOT/"archive"/previous).read_bytes())
+    digest(out/HUD/previous)
     valid(seen==EXPECTED,seen)
     put(out/"addons.xml",ET.tostring(index, encoding="utf-8", xml_declaration=True))
     digest(out/"addons.xml")
