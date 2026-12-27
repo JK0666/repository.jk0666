@@ -486,5 +486,29 @@
   "DV 及 HDR10 設定確認後，於下次播放生效。": [
     "DV 和 HDR10 设置确认后，下次播放生效。",
     "Confirmed DV and HDR10 changes take effect on the next playback."
+  ],
+  "畫面示範": [
+    "画面示例",
+    "Screenshots"
+  ],
+  "畫質設定 · v1.5.0": [
+    "画质设置 · v1.5.0",
+    "Picture settings · v1.5.0"
+  ],
+  "遙控與硬件監控": [
+    "遥控与硬件监控",
+    "Remote and hardware"
+  ],
+  "播放與杜比視界": [
+    "播放与杜比视界",
+    "Playback and Dolby Vision"
+  ],
+  "音樂頻譜": [
+    "音乐频谱",
+    "Music spectrum"
+  ],
+  "網盤瀏覽": [
+    "网盘浏览",
+    "Cloud storage"
   ]
 }
