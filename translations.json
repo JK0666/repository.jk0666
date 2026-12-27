@@ -1,0 +1,402 @@
+{
+  "個人首頁 →": [
+    "个人首页 →",
+    "Profile →"
+  ],
+  "JK0666 插件庫": [
+    "JK0666 插件库",
+    "JK0666 Add-ons"
+  ],
+  "首次使用？先安裝軟件庫，即可在 Kodi 選擇插件並接收更新。": [
+    "首次使用？先安装软件库，即可在 Kodi 中选择插件并接收更新。",
+    "Install the repository once to browse add-ons and receive updates in Kodi."
+  ],
+  "下載軟件庫 ZIP": [
+    "下载软件库 ZIP",
+    "Download repository ZIP"
+  ],
+  "安裝教學 →": [
+    "安装指南 →",
+    "Installation guide →"
+  ],
+  "影音播放": [
+    "影音播放",
+    "Media playback"
+  ],
+  "用手機看播放數據，減少 Hades 的 OSD 負載": [
+    "用手机查看播放数据，减轻 Hades 屏显（OSD）负担",
+    "Monitor playback on your phone to reduce Hades OSD overhead."
+  ],
+  "介紹": [
+    "介绍",
+    "Overview"
+  ],
+  "舊版": [
+    "旧版",
+    "History"
+  ],
+  "下載": [
+    "下载",
+    "Download"
+  ],
+  "同步媒體庫、瀏覽動態分庫及播放原盤": [
+    "同步媒体库、浏览动态分库及播放原盘",
+    "Sync libraries, browse dynamic nodes and play disc images."
+  ],
+  "用電視瀏覽音樂庫、播放清單及切換音區": [
+    "用电视浏览音乐库、播放列表及切换音区",
+    "Browse your music and playlists on TV and switch zones."
+  ],
+  "系統工具": [
+    "系统工具",
+    "System tools"
+  ],
+  "檢查 HDMI 握手後的黑屏問題": [
+    "检查 HDMI 握手后的黑屏问题",
+    "Diagnose black screens after an HDMI handshake."
+  ],
+  "製作、預覽及還原開機動畫": [
+    "制作、预览及还原开机动画",
+    "Create, preview and restore boot animations."
+  ],
+  "在 Kodi 安裝": [
+    "在 Kodi 中安装",
+    "Install in Kodi"
+  ],
+  "下載軟件庫 ZIP，或在檔案管理員加入上方源地址。": [
+    "下载软件库 ZIP，或在文件管理器中添加上方源地址。",
+    "Download the repository ZIP or add the address above in Kodi’s file manager."
+  ],
+  "在插件選擇「從 ZIP 檔案安裝」，選取 repository.jk0666 安裝包。": [
+    "在插件中选择「从 ZIP 文件安装」，选取 repository.jk0666 安装包。",
+    "In Add-ons, select “Install from zip file” and choose the repository.jk0666 ZIP."
+  ],
+  "進入「從庫安裝」→ JK0666 Repository，選擇插件。": [
+    "进入「从库安装」→ JK0666 Repository，选择插件。",
+    "Go to “Install from repository” → JK0666 Repository and choose an add-on."
+  ],
+  "知道了": [
+    "知道了",
+    "Done"
+  ],
+  "← 插件庫": [
+    "← 插件库",
+    "← Add-ons"
+  ],
+  "個人首頁": [
+    "个人首页",
+    "Profile"
+  ],
+  "一般機型選 CE / LE 版。RK3588 版僅供 LibreELEC R2011 單次試播，請按機型選擇。": [
+    "一般机型选 CE / LE 版。RK3588 版仅支持 LibreELEC R2011 单次试播，请按机型选择。",
+    "Choose CE / LE for most devices. The RK3588 build supports a one-boot trial only on LibreELEC R2011."
+  ],
+  "插件下載 ↓": [
+    "插件下载 ↓",
+    "Get the add-on ↓"
+  ],
+  "動畫素材 ↓": [
+    "动画素材 ↓",
+    "Animation clips ↓"
+  ],
+  "GitHub 專案 ↗": [
+    "GitHub 项目 ↗",
+    "GitHub project ↗"
+  ],
+  "插件下載": [
+    "插件下载",
+    "Add-on downloads"
+  ],
+  "手動安裝 ZIP": [
+    "手动安装 ZIP",
+    "Manual ZIP installation"
+  ],
+  "CE / LE 通用版　v1.1.0": [
+    "CE / LE 通用版　v1.1.0",
+    "CE / LE standard · v1.1.0"
+  ],
+  "下載 ZIP": [
+    "下载 ZIP",
+    "Download ZIP"
+  ],
+  "RK3588 · LE R2011 限定　v1.1.0": [
+    "RK3588 · 仅限 LE R2011　v1.1.0",
+    "RK3588 · LE R2011 only · v1.1.0"
+  ],
+  "開機動畫素材": [
+    "开机动画素材",
+    "Boot animation clips"
+  ],
+  "三款均為無聲 MP4（H.264）。下載到播放器本機後，在插件內選取影片並預覽，重新開啟插件即可套用。": [
+    "三款均为无声 MP4（H.264）。下载到播放器本机后，在插件内选择视频并预览，重新打开插件即可应用。",
+    "All three clips are silent H.264 MP4 files. Save one on your player, select it in the add-on and preview it. Reopen the add-on to apply it."
+  ],
+  "1920 × 1080 · 30 fps · 5 秒": [
+    "1920 × 1080 · 30 fps · 5 秒",
+    "1920 × 1080 · 30 fps · 5 s"
+  ],
+  "下載 MP4 · 408 KB": [
+    "下载 MP4 · 408 KB",
+    "Download MP4 · 408 KB"
+  ],
+  "3840 × 2160 · 60 fps · 5 秒": [
+    "3840 × 2160 · 60 fps · 5 秒",
+    "3840 × 2160 · 60 fps · 5 s"
+  ],
+  "下載 MP4 · 841 KB": [
+    "下载 MP4 · 841 KB",
+    "Download MP4 · 841 KB"
+  ],
+  "3840 × 2160 · 60 fps · 6 秒": [
+    "3840 × 2160 · 60 fps · 6 秒",
+    "3840 × 2160 · 60 fps · 6 s"
+  ],
+  "下載 MP4 · 834 KB": [
+    "下载 MP4 · 834 KB",
+    "Download MP4 · 834 KB"
+  ],
+  "自備影片建議用 H.264 MP4。CoreELEC 選 1080p、24 或 30 fps，長度 3–6 秒。LibreELEC Hades x86-64 最高支援 4K、30 或 60 fps，長度建議 4–6 秒。": [
+    "自备视频建议使用 H.264 MP4。CoreELEC 选 1080p、24 或 30 fps，时长 3–6 秒。LibreELEC Hades x86-64 最高支持 4K、30 或 60 fps，建议 4–6 秒。",
+    "For your own clips, use H.264 MP4. For CoreELEC, use 1080p at 24 or 30 fps for 3–6 seconds. LibreELEC Hades x86-64 supports up to 4K at 30 or 60 fps. Aim for 4–6 seconds."
+  ],
+  "← 返回插件庫": [
+    "← 返回插件库",
+    "← Back to add-ons"
+  ],
+  "程式變更記錄 ↗": [
+    "代码更新记录 ↗",
+    "GitHub commits ↗"
+  ],
+  "僅適用於 Intel LibreELEC。請停止播放後執行相容性自檢。實際黑屏復原效果仍待驗證。": [
+    "仅适用于 Intel LibreELEC。请停止播放后运行兼容性自检。实际黑屏恢复效果仍待验证。",
+    "Intel LibreELEC only. Stop playback before running the compatibility check. Black screen recovery has not yet been verified."
+  ],
+  "下載 ↓": [
+    "下载 ↓",
+    "Download ↓"
+  ],
+  "推薦版": [
+    "推荐版",
+    "Recommended"
+  ],
+  "Roon 完整版　v1.4.3.2": [
+    "Roon 完整版　v1.4.3.2",
+    "Full edition with Roon · v1.4.3.2"
+  ],
+  "用手機即時查看幀率、掉幀和緩衝狀況。看電影時，毋須長開 Hades 畫面上的資訊欄（OSD），減少 GPU 額外負擔。": [
+    "用手机实时查看帧率、掉帧和缓冲情况。看电影时，无需一直打开 Hades 的屏幕信息栏（OSD），减轻 GPU 的额外负担。",
+    "Check frame rate, dropped frames and buffering on your phone. Leave the Hades on-screen display (OSD) off while watching to reduce GPU overhead."
+  ],
+  "亦可查看硬件溫度和音樂頻譜、遙控播放、瀏覽媒體庫及控制 Roon。": [
+    "还可查看硬件温度和音乐频谱、遥控播放、浏览媒体库及控制 Roon。",
+    "Check temperatures and the music spectrum, browse your library and control playback and Roon."
+  ],
+  "Roon 插件介紹及下載 →": [
+    "Roon 插件介绍及下载 →",
+    "Roon add-on and download →"
+  ],
+  "其他版本 ↓": [
+    "其他版本 ↓",
+    "Other versions ↓"
+  ],
+  "主要功能": [
+    "主要功能",
+    "Features"
+  ],
+  "HUD 從 Kodi 及系統讀取播放數據，由手機瀏覽器繪製圖表，減少電視端持續繪製 OSD 的需要。": [
+    "HUD 从 Kodi 和系统读取播放数据，由手机浏览器绘制图表，减少电视端持续绘制 OSD 的需要。",
+    "HUD reads playback data from Kodi and the operating system. Your phone’s browser draws the charts, so the TV can keep the OSD off."
+  ],
+  "播放效能": [
+    "播放性能",
+    "Playback performance"
+  ],
+  "對照即時幀率（FPS）、單幀耗時、掉幀及跳幀次數，判斷畫面何時出現卡頓。": [
+    "对照实时帧率（FPS）、单帧耗时、掉帧及跳帧次数，判断画面何时出现卡顿。",
+    "Compare live FPS, frame times, dropped frames and skipped frames to spot stuttering."
+  ],
+  "緩衝與網絡": [
+    "缓冲与网络",
+    "Buffering and network"
+  ],
+  "查看影音緩衝比例、數據快取及即時網速，排查串流供應是否跟得上播放。": [
+    "查看影音缓冲比例、数据缓存及实时网速，判断串流速度能否跟上播放。",
+    "Check audio and video buffer levels, the data cache and network speed to see whether the stream can keep up."
+  ],
+  "影音訊號": [
+    "影音信号",
+    "Audio and video"
+  ],
+  "比較片源解像度、編碼與實際輸出更新率，查看 HDR 格式、音軌及音訊直通狀態。": [
+    "对照片源分辨率、编码与实际输出刷新率，查看 HDR 格式、音轨及音频直通状态。",
+    "Check source resolution and codec, output refresh rate, HDR format, audio track and passthrough status."
+  ],
+  "硬件監控": [
+    "硬件监控",
+    "Hardware monitoring"
+  ],
+  "追蹤 CPU、GPU 使用率、頻率及溫度，查看記憶體用量。可用讀數視硬件及驅動而定。": [
+    "跟踪 CPU、GPU 使用率、频率及温度，查看内存用量。可用读数取决于硬件及驱动。",
+    "Track CPU and GPU usage, clocks, temperatures and memory use. Available readings depend on hardware and drivers."
+  ],
+  "遙控與媒體庫": [
+    "遥控与媒体库",
+    "Remote and library"
+  ],
+  "用手機搜尋 Kodi、Emby 媒體庫，瀏覽網盤，控制播放進度、音量及字幕。": [
+    "用手机搜索 Kodi、Emby 媒体库，浏览网盘，控制播放进度、音量及字幕。",
+    "Search Kodi and Emby libraries, browse cloud storage, seek, change volume and control subtitles from your phone."
+  ],
+  "音樂與 Roon": [
+    "音乐与 Roon",
+    "Music and Roon"
+  ],
+  "管理待播清單、切換播放裝置。相容主機可顯示即時音樂頻譜，配合 Roon 插件可搜尋及控制播放。": [
+    "管理待播列表、切换播放设备。兼容主机可显示实时音乐频谱，配合 Roon 插件可搜索及控制播放。",
+    "Manage the queue and switch players. Compatible devices show a live music spectrum. Use the Roon add-on to search and control playback."
+  ],
+  "測試及用戶回饋機型": [
+    "测试及用户反馈机型",
+    "Devices tested or reported by users"
+  ],
+  "機型／平台": [
+    "机型／平台",
+    "Device / platform"
+  ],
+  "處理器／顯示核心": [
+    "处理器／显示核心",
+    "CPU / GPU"
+  ],
+  "支援 LibreELEC 及 CoreELEC，實際監控項目視硬件、驅動及系統版本而定。": [
+    "支持 LibreELEC 及 CoreELEC，实际监控项目取决于硬件、驱动及系统版本。",
+    "Supports LibreELEC and CoreELEC. Available metrics depend on hardware, drivers and OS version."
+  ],
+  "歷史版本": [
+    "历史版本",
+    "Previous versions"
+  ],
+  "媒體庫版": [
+    "媒体库版",
+    "Library edition"
+  ],
+  "支援 OSD 監控、Emby、網盤及音樂頻譜，未加入 Roon。": [
+    "支持 OSD 监控、Emby、网盘及音乐频谱，未加入 Roon。",
+    "Includes OSD monitoring, Emby, cloud storage and music spectrum. No Roon support."
+  ],
+  "暫未提供下載": [
+    "暂未提供下载",
+    "Unavailable"
+  ],
+  "OSD 輕量版": [
+    "OSD 轻量版",
+    "OSD Lite"
+  ],
+  "專注播放監控，無媒體庫瀏覽及 Roon。": [
+    "专注播放监控，无媒体库浏览及 Roon。",
+    "Playback monitoring only. No library browser or Roon."
+  ],
+  "安裝後如何開啟？": [
+    "安装后如何打开？",
+    "How do I open HUD?"
+  ],
+  "在 Kodi 啟用 ELEC Hud Monitor，手機連上同一個可信內網，再用瀏覽器開啟": [
+    "在 Kodi 启用 ELEC Hud Monitor，手机连接同一可信局域网，再用浏览器打开",
+    "Enable ELEC Hud Monitor in Kodi. Connect your phone to the same trusted LAN and open"
+  ],
+  "http://主機IP:8766": [
+    "http://主机IP:8766",
+    "http://DEVICE-IP:8766"
+  ],
+  "同步 Emby 媒體庫、瀏覽動態分庫及播放 ISO 原盤。": [
+    "同步 Emby 媒体库、浏览动态分库及播放 ISO 原盘。",
+    "Sync your Emby library, browse dynamic nodes and play ISO images."
+  ],
+  "下載主服務 ZIP": [
+    "下载主服务 ZIP",
+    "Download service ZIP"
+  ],
+  "查看舊版 ↓": [
+    "查看旧版 ↓",
+    "Previous versions ↓"
+  ],
+  "安裝主服務後，按 Kodi 提示安裝。沒有提示時可手動下載。": [
+    "安装主服务后，按 Kodi 提示安装。没有提示时可手动下载。",
+    "Install the main service first, then follow Kodi’s prompt. If no prompt appears, download the helper manually."
+  ],
+  "下載 Helper": [
+    "下载 Helper",
+    "Download Helper"
+  ],
+  "支援同步及動態分庫封面，保留透明標誌。": [
+    "支持同步及动态分库封面，保留透明标志。",
+    "Shows covers for synced and dynamic libraries and preserves logo transparency."
+  ],
+  "切換版本前請先備份": [
+    "切换版本前请先备份",
+    "Back up before switching versions"
+  ],
+  "此版本與官方插件共用相同的插件 ID。安裝時請確認來源為 JK0666 Repository。": [
+    "此版本与官方插件共用相同的插件 ID。安装时请确认来源为 JK0666 Repository。",
+    "This build shares its ID with the official add-on. Select JK0666 Repository as the installation source."
+  ],
+  "為 LibreELEC 及 CoreELEC 開發影音插件與系統工具。": [
+    "为 LibreELEC 和 CoreELEC 开发影音插件与系统工具。",
+    "Media add-ons and system tools for LibreELEC and CoreELEC."
+  ],
+  "前往插件庫及安裝教學 →": [
+    "前往插件库及安装指南 →",
+    "Add-ons and installation guide →"
+  ],
+  "軟件庫及更新說明": [
+    "软件库及更新说明",
+    "Repository and release notes"
+  ],
+  "專案": [
+    "项目",
+    "Project"
+  ],
+  "平台": [
+    "平台",
+    "Platform"
+  ],
+  "版本": [
+    "版本",
+    "Versions"
+  ],
+  "點選專案名稱查看介紹。CE 代表 CoreELEC，LE 代表 LibreELEC。各機型限制請參閱專案說明。": [
+    "点击项目名称查看介绍。CE 代表 CoreELEC，LE 代表 LibreELEC。各机型限制请参阅项目说明。",
+    "Select a project for details. CE means CoreELEC. LE means LibreELEC. Check each project for device restrictions."
+  ],
+  "需要 Python 3.10 或以上及 Roon Server。輸入伺服器的內網 IPv4 地址，再到 Roon 授權。": [
+    "需要 Python 3.10 或以上版本及 Roon Server。输入服务器的局域网 IPv4 地址，再到 Roon 授权。",
+    "Requires Python 3.10 or later and Roon Server. Enter the server’s LAN IPv4 address and authorize the extension in Roon."
+  ],
+  "GitHub 倉庫說明 ↗": [
+    "GitHub 仓库说明 ↗",
+    "GitHub README ↗"
+  ],
+  "複製源地址": [
+    "复制源地址",
+    "Copy source URL"
+  ],
+  "已複製源地址": [
+    "已复制源地址",
+    "Source URL copied"
+  ],
+  "。": [
+    "。",
+    "."
+  ],
+  "CoreELEC 動畫預覽": [
+    "CoreELEC 动画预览",
+    "CoreELEC animation preview"
+  ],
+  "LibreELEC Blue 動畫預覽": [
+    "LibreELEC Blue 动画预览",
+    "LibreELEC Blue animation preview"
+  ],
+  "LibreELEC Prism 動畫預覽": [
+    "LibreELEC Prism 动画预览",
+    "LibreELEC Prism animation preview"
+  ]
+}

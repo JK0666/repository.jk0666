@@ -1,5 +1,6 @@
 """Build a static Kodi repository from reviewed, versioned ZIPs. Python 3.9+."""
 import hashlib
+import json
 from pathlib import Path, PurePosixPath
 import re
 import shutil
@@ -102,6 +103,22 @@ def metadata(a, out):
         ET.SubElement(m.find("assets"),"screenshot").text = path
 
 
+def localize_page(html):
+    catalog = json.loads((ROOT / "translations.json").read_text(encoding="utf-8"))
+    messages = {k: v for k, v in catalog.items() if k in html or k == "已複製源地址"}
+    css = (ROOT / "language.css").read_text(encoding="utf-8")
+    js = (ROOT / "language.js").read_text(encoding="utf-8")
+    picker = (
+        '<div class="languages" role="group" aria-label="語言">'
+        '<button lang="zh-Hant">繁中</button><button lang="zh-Hans">简中</button>'
+        '<button lang="en">EN</button></div>'
+    )
+    payload = json.dumps(messages, ensure_ascii=False).replace("<", r"\u003c")
+    scripts = f'<script type="application/json" id="messages">{payload}</script><script>{js}</script>'
+    html = html.replace("</style>", css + "</style><body>" + picker, 1)
+    return html.replace("</html>", scripts + "</body></html>").encode("utf-8")
+
+
 def build(out):
     out.mkdir(parents=True, exist_ok=False)
     index = ET.Element("addons")
@@ -139,9 +156,9 @@ def build(out):
     put(out/"addons.xml",ET.tostring(index, encoding="utf-8", xml_declaration=True))
     digest(out/"addons.xml")
     page=(ROOT/"index.template.html").read_text(encoding="utf-8").replace("@INSTALLER@",installer)
-    put(out/"index.html",page.encode())
+    put(out/"index.html",localize_page(page))
     for detail in sorted((ROOT / "pages").glob("*.html")):
-        put(out / detail.name, detail.read_bytes())
+        put(out / detail.name, localize_page(detail.read_text(encoding="utf-8")))
     for clip in sorted((ROOT / "animations").glob("*.MP4")):
         put(out / "animations" / clip.name, clip.read_bytes())
     print("Verified and indexed",sorted(seen))
