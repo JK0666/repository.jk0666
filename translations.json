@@ -398,5 +398,21 @@
   "LibreELEC Prism 動畫預覽": [
     "LibreELEC Prism 动画预览",
     "LibreELEC Prism animation preview"
+  ],
+  "選擇適用平台": [
+    "选择适用平台",
+    "Choose your platform"
+  ],
+  "LibreELEC ARM64 · 僅 R2011 可單次試播，其他機型只供檢測。": [
+    "LibreELEC ARM64 · 仅 R2011 可单次试播，其他机型仅支持检测。",
+    "LibreELEC ARM64 · One-boot trial on R2011 only. Diagnostics only on other models."
+  ],
+  "下載 CE / LE 版": [
+    "下载 CE / LE 版",
+    "Download CE / LE"
+  ],
+  "下載 RK3588 版": [
+    "下载 RK3588 版",
+    "Download RK3588"
   ]
 }
