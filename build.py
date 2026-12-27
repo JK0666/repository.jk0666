@@ -142,6 +142,8 @@ def build(out):
     put(out/"index.html",page.encode())
     for detail in sorted((ROOT / "pages").glob("*.html")):
         put(out / detail.name, detail.read_bytes())
+    for clip in sorted((ROOT / "animations").glob("*.MP4")):
+        put(out / "animations" / clip.name, clip.read_bytes())
     print("Verified and indexed",sorted(seen))
 
 
