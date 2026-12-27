@@ -140,6 +140,8 @@ def build(out):
     digest(out/"addons.xml")
     page=(ROOT/"index.template.html").read_text(encoding="utf-8").replace("@INSTALLER@",installer)
     put(out/"index.html",page.encode())
+    for detail in sorted((ROOT / "pages").glob("*.html")):
+        put(out / detail.name, detail.read_bytes())
     print("Verified and indexed",sorted(seen))
 
 
