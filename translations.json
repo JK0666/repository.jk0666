@@ -539,6 +539,10 @@
     "修正 Hades 3.0.1 丢失海报、背景、Logo 及人物图的兼容问题。",
     "Fixes missing posters, backgrounds, logos and portraits on Hades 3.0.1."
   ],
+  "⚠️ 留意 115 網盤並發連線上限，同一帳戶同時進行多項下載或播放可能互相佔線。": [
+    "⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。",
+    "⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections."
+  ],
   "播放核心已在 Intel NUC 11（LE）實測，CE 僅完成隔離驗證。其他機型及跨機 ISO 續播仍待驗證。": [
     "播放核心已在 Intel NUC 11（LE）实测，CE 仅完成隔离验证。其他机型及跨设备 ISO 续播仍待验证。",
     "Playback code tested on Intel NUC 11 (LE). CE was tested in isolation only. Other devices and cross-device ISO resume remain unverified."
