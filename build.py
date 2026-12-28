@@ -130,9 +130,11 @@ def build(out):
             a = ET.fromstring(z.read(manifest))
             aid, v = a.attrib["id"], a.attrib["version"]
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v)
-                  or (aid == EMBY and v == "12.5.5.7~rc5"), src)
-            valid(src.name == f"{aid}-{v}.zip",src)
+            # The RC5 download link is stable. Kodi fetches the exact manifest version.
+            canonical = f"{aid}-{v}.zip"
+            rc51 = aid == EMBY and v == "12.5.5.7~rc5.1"
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or rc51, src)
+            valid(src.name == (f"{EMBY}-12.5.5.7~rc5.zip" if rc51 else canonical), src)
             seen.add(aid)
             for entry in z.infolist():
                 valid(safe(entry.filename).startswith(aid+"/") and (entry.external_attr>>28)!=10,entry.filename)
@@ -142,6 +144,10 @@ def build(out):
             target = out/aid/src.name
             put(target, src.read_bytes())
             digest(target)
+            if src.name != canonical:
+                update = out/aid/canonical
+                put(update, target.read_bytes())
+                digest(update)
             for art in a.findall(".//assets/*"):
                 path = safe(art.text)
                 put(out/aid/path, z.read(aid+"/"+path))
