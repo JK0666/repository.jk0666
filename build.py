@@ -67,11 +67,11 @@ def metadata(a, out):
         localized(m, "summary", ["Video Helper for Emby dynamic libraries", "Emby 動態分庫助手", "Emby 动态分库助手"])
         localized(m, "description", ["Install Emby NextGen first.", "請先安裝 Emby NextGen。", "请先安装 Emby NextGen。"])
     if aid == EMBY:
-        localized(m, "summary", ["Emby NextGen for CE/LE", "Emby NextGen 非官方 CE／LE 版", "Emby NextGen 非官方 CE／LE 版"])
+        # Use the package's own localized release status and notes.
+        for lang in LANGS:
+            for field in ("summary", "description", "news"):
+                valid(m.findtext(f"{field}[@lang='{lang}']"), (aid, field, lang))
     updates = {
-        EMBY: ["Install NextGen first, then Video Helper. Cloud ISO playback needs testing.",
-               "先裝 NextGen，再按提示安裝 Video Helper。雲端 ISO 實播待驗。",
-               "先装 NextGen，再按提示安装 Video Helper。云端 ISO 实播待验。"],
         HUD: [a.findtext(f".//news[@lang='{lang}']") for lang in ("en_GB", "zh_TW", "zh_CN")],
         "script.elec.bootanimation": ["CE static splash and single playback. Reapply older CE animations after upgrading.",
             "CE 靜態過場後單次播放，舊版動畫升級後需重新套用。", "CE 静态过场后单次播放，旧版动画升级后需重新应用。"],
@@ -130,7 +130,8 @@ def build(out):
             a = ET.fromstring(z.read(manifest))
             aid, v = a.attrib["id"], a.attrib["version"]
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v), src)
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v)
+                  or (aid == EMBY and v == "12.5.5.7~rc5"), src)
             valid(src.name == f"{aid}-{v}.zip",src)
             seen.add(aid)
             for entry in z.infolist():
@@ -151,10 +152,16 @@ def build(out):
                 installer = src.name
             metadata(a, out)
             index.append(a)
-    # Preserve the original download URL without indexing a second HUD version.
-    previous = "service.le.monitor-1.4.3.2.zip"
-    put(out/HUD/previous, (ROOT/"archive"/previous).read_bytes())
-    digest(out/HUD/previous)
+    # Keep published links working without indexing old versions.
+    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.5")):
+        previous = f"{aid}-{version}.zip"
+        source = ROOT / "archive" / previous
+        with ZipFile(source) as z:
+            old = ET.fromstring(z.read(f"{aid}/addon.xml"))
+            valid(z.testzip() is None and old.get("id") == aid and
+                  old.get("version") == version, source)
+        put(out/aid/previous, source.read_bytes())
+        digest(out/aid/previous)
     valid(seen==EXPECTED,seen)
     put(out/"addons.xml",ET.tostring(index, encoding="utf-8", xml_declaration=True))
     digest(out/"addons.xml")

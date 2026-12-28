@@ -510,5 +510,49 @@
   "網盤瀏覽": [
     "网盘浏览",
     "Cloud storage"
+  ],
+  "RC5 公開測試版": [
+    "RC5 公开测试版",
+    "RC5 public test build"
+  ],
+  "智能直讀、雙線預讀及 Hades 圖片修正": [
+    "智能直读、双线预读及 Hades 图片修正",
+    "Smart direct play, dual-stream read-ahead and Hades artwork fixes"
+  ],
+  "以原作者 quickmic 的 12.5.5 版為基礎，保留媒體庫同步及動態分庫。": [
+    "基于原作者 quickmic 的 12.5.5 版，保留媒体库同步及动态分库。",
+    "Based on quickmic’s 12.5.5 release. Keeps library sync and dynamic browsing."
+  ],
+  "智能直讀保留 Add-on 架構，起播時優先直讀片源，無法直讀時可回退至原有流程。": [
+    "智能直读保留 Add-on 架构，起播时优先直读片源，无法直读时可回退至原有流程。",
+    "Smart direct play keeps Add-on mode. It tries the source directly first and can fall back to the original playback flow."
+  ],
+  "支援分段讀取的 HTTP ISO、MKV 可在插件內開啟智能雙線下載及自適應預讀。": [
+    "支持分段读取的 HTTP ISO、MKV 可在插件内开启智能双线下载及自适应预读。",
+    "For HTTP ISO and MKV sources that support byte ranges, you can enable dual connections and adaptive read-ahead in the add-on."
+  ],
+  "改善原盤播放、多版本選源，以及緩衝和跳播後的斷讀恢復。保留 Kodi 原生多碟播放流程。": [
+    "改善原盘播放、多版本选源，以及缓冲和跳播后的断读恢复。保留 Kodi 原生多碟播放流程。",
+    "Improves disc playback, version selection and recovery after buffering or seeking. Keeps Kodi’s native handling of multi-disc titles."
+  ],
+  "修正 Hades 3.0.1 遺失海報、背景、Logo 及人物圖的兼容問題。": [
+    "修正 Hades 3.0.1 丢失海报、背景、Logo 及人物图的兼容问题。",
+    "Fixes missing posters, backgrounds, logos and portraits on Hades 3.0.1."
+  ],
+  "播放核心已在 Intel NUC 11（LE）實測，CE 僅完成隔離驗證。其他機型及跨機 ISO 續播仍待驗證。": [
+    "播放核心已在 Intel NUC 11（LE）实测，CE 仅完成隔离验证。其他机型及跨设备 ISO 续播仍待验证。",
+    "Playback code tested on Intel NUC 11 (LE). CE was tested in isolation only. Other devices and cross-device ISO resume remain unverified."
+  ],
+  "播放模式比較（繁中）": [
+    "播放模式比较（繁体中文）",
+    "Playback modes (Traditional Chinese)"
+  ],
+  "上一個正式版": [
+    "上一个正式版",
+    "Previous stable release"
+  ],
+  "下載 12.5.5.5": [
+    "下载 12.5.5.5",
+    "Download 12.5.5.5"
   ]
 }
