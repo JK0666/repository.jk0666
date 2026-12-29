@@ -19,7 +19,7 @@ RELINK = "service.elec.hdmirelink"
 VIDEO = "plugin.video.emby-next-gen"
 RK = "script.elec.bootanimation.rk"
 EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK, "script.elec.bootanimation"}
-RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4", "12.5.5.5"}, HUD: {"1.4.3.2", "1.4.0", "1.4.3", "1.4.3.1"}}
+RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4", "12.5.5.5"}, HUD: {"1.5.0", "1.4.3.2", "1.4.0", "1.4.3", "1.4.3.1"}}
 
 
 def valid(ok, msg):
@@ -84,7 +84,13 @@ def metadata(a, out):
         localized(m, "news", updates[aid])
         for lang, label, note in zip(LANGS, labels, updates[aid]):
             desc = m.find(f"description[@lang='{lang}']")
-            desc.text = (label + " · " + note + "\n" + (desc.text or "")).strip()
+            body = desc.text or ""
+            if aid == HUD and a.get("version") == "1.5.1":
+                # HUD includes these changes in both metadata fields. Keep the platform note.
+                intro, sep, features = body.partition("\n\n1.5.1\n")
+                if sep:
+                    body = intro + "\n" + features.splitlines()[-1]
+            desc.text = (label + " · " + note + "\n" + body).strip()
             summary = m.find(f"summary[@lang='{lang}']")
             if summary is not None:
                 summary.text = label + " · " + (summary.text or "")
@@ -159,7 +165,7 @@ def build(out):
             metadata(a, out)
             index.append(a)
     # Offer selected downloads separately from the Kodi update index.
-    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
+    for aid, version in ((HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:

@@ -562,5 +562,37 @@
   "下載 12.5.5.2": [
     "下载 12.5.5.2",
     "Download 12.5.5.2"
+  ],
+  "Hades 3.0 適配版　v1.5.1": [
+    "Hades 3.0 适配版　v1.5.1",
+    "Hades 3.0 support · v1.5.1"
+  ],
+  "Hades 3.0 適配版": [
+    "Hades 3.0 适配版",
+    "Hades 3.0 support"
+  ],
+  "支援 Hades 畫質調校及搜尋記錄。": [
+    "支持 Hades 画质调校及搜索记录。",
+    "Includes Hades picture controls and search history."
+  ],
+  "雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。": [
+    "双显卡按实际输出识别 NVIDIA 或核显。分开显示 GPU 与 NVDEC 负载，缺少可靠读数时显示「—」。",
+    "HUD identifies the active output on systems with integrated and NVIDIA graphics. GPU and NVDEC loads are shown separately. Unavailable readings show “—”."
+  ],
+  "改善 CD2 ISO 續播及切換影片，連按同一項只啟動一次。": [
+    "改善 CD2 ISO 续播及切换影片，连按同一项只启动一次。",
+    "Improves CD2 ISO resume and switching videos. Repeated taps share the same pending request."
+  ],
+  "加強 Emby 動態分庫、多版本及藍光播放清單辨識，改善繁簡搜尋及海報資訊。": [
+    "加强 Emby 动态分库、多版本及蓝光播放列表识别，改善繁简搜索及海报信息。",
+    "Improves Emby dynamic library, edition and Blu-ray playlist matching, Chinese search and poster details."
+  ],
+  "更新亮度記錄、畫質狀態及 Intel 功耗顯示。": [
+    "更新亮度记录、画质状态及 Intel 功耗显示。",
+    "Updates brightness history, picture status and Intel power readings."
+  ],
+  "支援 CoreELEC 及 LibreELEC，按驅動提供讀數。本版以 CE／LE 副本及 790 Pro 雙顯卡診斷資料驗證，RTX 5060 顯卡塢尚待實機確認。": [
+    "支持 CoreELEC 及 LibreELEC，按驱动提供读数。本版使用 CE／LE 副本及 790 Pro 双显卡诊断数据验证，RTX 5060 显卡坞尚待实机确认。",
+    "Supports CoreELEC and LibreELEC. Readings depend on driver support. Tested with CE and LE copies and 790 Pro diagnostic data. Live RTX 5060 dock testing is pending."
   ]
 }
