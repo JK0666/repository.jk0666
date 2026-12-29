@@ -132,9 +132,9 @@ def build(out):
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
             # The RC5 download link is stable. Kodi fetches the exact manifest version.
             canonical = f"{aid}-{v}.zip"
-            rc51 = aid == EMBY and v == "12.5.5.7~rc5.1"
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or rc51, src)
-            valid(src.name == (f"{EMBY}-12.5.5.7~rc5.zip" if rc51 else canonical), src)
+            rc52 = aid == EMBY and v == "12.5.5.7~rc5.2"
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or rc52, src)
+            valid(src.name == (f"{EMBY}-12.5.5.7~rc5.zip" if rc52 else canonical), src)
             seen.add(aid)
             for entry in z.infolist():
                 valid(safe(entry.filename).startswith(aid+"/") and (entry.external_attr>>28)!=10,entry.filename)
@@ -159,7 +159,7 @@ def build(out):
             metadata(a, out)
             index.append(a)
     # Offer selected downloads separately from the Kodi update index.
-    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.2")):
+    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:

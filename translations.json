@@ -511,9 +511,13 @@
     "网盘浏览",
     "Cloud storage"
   ],
-  "RC5 公開測試版": [
-    "RC5 公开测试版",
-    "RC5 public test build"
+  "CE 兼容性優化。": [
+    "CE 兼容性优化。",
+    "CoreELEC compatibility improvements."
+  ],
+  "RC5.2 公開測試版": [
+    "RC5.2 公开测试版",
+    "RC5.2 public test build"
   ],
   "智能直讀、雙線預讀及 Hades 圖片修正": [
     "智能直读、双线预读及 Hades 图片修正",
@@ -543,9 +547,9 @@
     "⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。",
     "⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections."
   ],
-  "播放核心已在 Intel NUC 11（LE）實測，CE 僅完成隔離驗證。其他機型及跨機 ISO 續播仍待驗證。": [
-    "播放核心已在 Intel NUC 11（LE）实测，CE 仅完成隔离验证。其他机型及跨设备 ISO 续播仍待验证。",
-    "Playback code tested on Intel NUC 11 (LE). CE was tested in isolation only. Other devices and cross-device ISO resume remain unverified."
+  "播放核心已在 Intel NUC 11（LE）實測，CE 已驗證 RC5.1 設定顯示及增量同步。其他機型及跨機 ISO 續播仍待驗證。": [
+    "播放核心已在 Intel NUC 11（LE）实测，CE 已验证 RC5.1 设置显示及增量同步。其他机型及跨设备 ISO 续播仍待验证。",
+    "Playback code tested on Intel NUC 11 (LE). RC5.1 settings display and incremental sync were verified on CE. Other devices and cross-device ISO resume remain unverified."
   ],
   "播放模式比較（繁中）": [
     "播放模式比较（繁体中文）",
