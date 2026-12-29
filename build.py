@@ -19,7 +19,7 @@ RELINK = "service.elec.hdmirelink"
 VIDEO = "plugin.video.emby-next-gen"
 RK = "script.elec.bootanimation.rk"
 EXPECTED = {RID, EMBY, VIDEO, ROON, HUD, RELINK, RK, "script.elec.bootanimation"}
-RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4"}, HUD: {"1.4.3.2", "1.4.0", "1.4.3", "1.4.3.1"}}
+RETIRED = {EMBY: {"12.5.5.1", "12.5.5.2", "12.5.5.3", "12.5.5.4", "12.5.5.5"}, HUD: {"1.4.3.2", "1.4.0", "1.4.3", "1.4.3.1"}}
 
 
 def valid(ok, msg):
@@ -158,8 +158,8 @@ def build(out):
                 installer = src.name
             metadata(a, out)
             index.append(a)
-    # Keep published links working without indexing old versions.
-    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.5")):
+    # Offer selected downloads separately from the Kodi update index.
+    for aid, version in ((HUD, "1.4.3.2"), (EMBY, "12.5.5.2")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:
