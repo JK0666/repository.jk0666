@@ -85,7 +85,7 @@ def metadata(a, out):
         for lang, label, note in zip(LANGS, labels, updates[aid]):
             desc = m.find(f"description[@lang='{lang}']")
             body = desc.text or ""
-            if aid == HUD and a.get("version") == "1.5.2":
+            if aid == HUD and a.get("version") in {"1.5.2", "1.6.0"}:
                 # Keep history in the news field and show the current description once.
                 desc.text = (label + " · " + body).strip()
                 continue
@@ -136,7 +136,9 @@ def build(out):
             aid, v = a.attrib["id"], a.attrib["version"]
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
             canonical = f"{aid}-{v}.zip"
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) and src.name == canonical, src)
+            # Preserve the upstream Next Gen release number and its extra patch component.
+            version_pattern = r"[0-9]+(?:\.[0-9]+){2,4}" if aid == EMBY else r"[0-9]+(?:\.[0-9]+){2,3}"
+            valid(re.fullmatch(version_pattern, v) and src.name == canonical, src)
             seen.add(aid)
             for entry in z.infolist():
                 valid(safe(entry.filename).startswith(aid+"/") and (entry.external_attr>>28)!=10,entry.filename)
@@ -157,7 +159,7 @@ def build(out):
             metadata(a, out)
             index.append(a)
     # Offer selected downloads separately from the Kodi update index.
-    for aid, version in ((HUD, "1.5.1"), (HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
+    for aid, version in ((HUD, "1.5.2"), (EMBY, "12.5.5.8"), (HUD, "1.5.1"), (HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:

@@ -650,5 +650,65 @@
   "下載 12.5.5.7~rc5.2": [
     "下载 12.5.5.7~rc5.2",
     "Download 12.5.5.7~rc5.2"
+  ],
+  "手機遙控、播放監察及最近播放記錄": [
+    "手机遥控、播放监控和最近播放记录",
+    "Mobile remote, playback monitoring and recent history"
+  ],
+  "智能雙線程、Emby 同步續播、SMB ISO 續播修正": [
+    "智能双线程、Emby 同步续播、SMB ISO 续播修复",
+    "Smart dual connections, Emby sync and improved SMB ISO resume"
+  ],
+  "在「播放器」展開「最近播放」，即可查看媒體庫、Emby、CD2 和網盤影片的進度。可重播、逐筆刪除或清空。": [
+    "在「播放器」展开「最近播放」，即可查看媒体库、Emby、CD2 和网盘影片的进度。可重播、逐条删除或清空。",
+    "Open Recent playback under Player for progress across Kodi, Emby, CD2 and cloud storage. Replay a title, remove an entry or clear the list."
+  ],
+  "手機收到播放狀態才會記錄。每部主機最多保留 50 筆，只存於這個瀏覽器，不會同步到主機。清除網站資料亦會刪除記錄。": [
+    "手机收到播放状态才会记录。每台主机最多保留 50 条，仅保存在当前浏览器，不会同步到主机。清除网站数据也会删除记录。",
+    "History starts when the browser receives playback updates. It keeps 50 entries per host on this browser only. Clearing site data also clears history."
+  ],
+  "已同步及動態分庫顯示名稱。最近播放缺海報時會顯示片名封面。影片有大小資料時保留容量標籤。": [
+    "已同步和动态分库显示名称。最近播放缺少海报时会显示片名封面。影片有大小信息时保留容量标签。",
+    "Synced and dynamic libraries show their names. Missing posters in recent playback use title cards. File size badges stay visible when available."
+  ],
+  "CD2 未掛載或檔案遺失時會提示。未能核實原片源的記錄只供查看。": [
+    "CD2 未挂载或文件丢失时会提示。无法核实原片源的记录仅供查看。",
+    "HUD warns if a CD2 mount or file is missing. History entries without a verified source are view-only."
+  ],
+  "本版通過 CE／LE 離線升級及手機瀏覽器模擬測試。舊版曾在 CE AM6B+ 驗證 SMB ISO 及劇集連播。CD2 長檔名開碟仍待實機確認。": [
+    "本版通过 CE／LE 离线升级及手机浏览器模拟测试。旧版曾在 CE AM6B+ 验证 SMB ISO 和剧集连播。CD2 长文件名开盘仍待实机确认。",
+    "This release passed offline CE and LE upgrade tests and mobile browser simulations. Earlier testing on CE AM6B+ covered SMB ISOs and episode transitions. CD2 disc images with long file names still need device testing."
+  ],
+  "改善 SMB ISO 重新開機後的續播。若 Emby 連線逾時，單版本、單碟原盤可用已核實的本機書籤續播。": [
+    "改善 SMB ISO 重启后的续播。若 Emby 连接超时，单版本、单碟原盘可用已核实的本机书签续播。",
+    "Improved SMB ISO resume after a restart. If Emby times out, a verified local bookmark can resume a single-edition, single-disc ISO."
+  ],
+  "修正 Kodi 較遲回報藍光標題時可能漏記播放進度的問題。": [
+    "修正 Kodi 较晚返回蓝光标题时可能漏记播放进度的问题。",
+    "Fixed missing progress when Kodi reports the Blu-ray title late."
+  ],
+  "適用於 CoreELEC 和 LibreELEC。本次修正已通過 CE／LE 離線驗證。舊版曾在 CE AM6B+ 驗證劇集連播。實機關機再開、跨機 ISO 續播及第三方播放器互通仍待確認。": [
+    "适用于 CoreELEC 和 LibreELEC。本次修复已通过 CE／LE 离线验证。旧版曾在 CE AM6B+ 验证剧集连播。实机关机再开、跨设备 ISO 续播及第三方播放器互通仍待确认。",
+    "For CoreELEC and LibreELEC. This fix passed offline checks for both platforms. Earlier tests on CE AM6B+ covered episode transitions. Device power cycles, cross-device ISO resume and third-party player compatibility still need verification."
+  ],
+  "Hades 3.0 適配版　v1.6.0": [
+    "Hades 3.0 适配版　v1.6.0",
+    "Hades 3.0 support · v1.6.0"
+  ],
+  "下載 12.5.5.8": [
+    "下载 12.5.5.8",
+    "Download 12.5.5.8"
+  ],
+  "智能雙線程及加強同步續播。": [
+    "智能双线程和加强同步续播。",
+    "Smart dual connections and enhanced resume sync."
+  ],
+  "從手機遙控 Kodi，查看幀率、掉幀、緩衝及各來源的最近播放記錄。": [
+    "从手机遥控 Kodi，查看帧率、掉帧、缓冲和各来源的最近播放记录。",
+    "Control Kodi from your phone and check frame rate, dropped frames, buffering and recent playback across sources."
+  ],
+  "劇集詳情、跳播及掛載 ISO 播放改進。": [
+    "剧集详情、跳播和挂载 ISO 播放改进。",
+    "Episode details, seeking and mounted ISO playback improvements."
   ]
 }
