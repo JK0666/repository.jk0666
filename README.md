@@ -25,8 +25,8 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.5.1 · 双显卡按实际输出识别 NVIDIA 或核显。分开显示 GPU 与 NVDEC 负载，缺少可靠读数时显示「—」。改善 CD2 ISO 续播及切换影片，连按同一项只启动一次。加强 Emby 动态分库、多版本及蓝光播放列表识别，改善繁简搜索及海报信息。 Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与高光细节在确认后于下次播放生效。HDR10 直通不受影响。媒体库、Emby 和 Roon 各保留最近五个不同的搜索词。 在 Kodi 中显示为 ELEC Hud Monitor。仅限可信局域网的 8766 端口，切勿对外开放。支持 Harmony 和硬件监控。内置频谱仅适用于 CE 21 ARMv7 和 LE 22 x86-64。
-- **Emby** · RC5 公开测试版 · 先装主服务，再装 Video Helper 浏览动态分库。基于 quickmic 12.5.5，与官方共用插件 ID。 支持分段读取的 HTTP ISO、MKV 可在插件内开启智能双线下载及自适应预读。 修正 Hades 3.0.1 丢失海报、背景、Logo 及人物图的兼容问题。 播放核心已在 Intel NUC 11（LE）实测，CE 仅完成隔离验证。其他机型及跨设备 ISO 续播仍待验证。
+- **HUD** · 1.5.2 · 改善剧集详情及同一 Emby 项目的多版本续播，减少重复跳转。挂载 ISO 保留原始路径。连续拖动进度条会合并操作，可立即确认。新增播放阶段、菜单状态及错误详情，修正部分设备无法下载诊断报告。 双显卡按实际输出识别 NVIDIA 或核显。分开显示 GPU 与 NVDEC 负载，缺少可靠读数时显示「—」。改善 CD2 ISO 续播及切换影片，连按同一项只启动一次。加强 Emby 动态分库、多版本及蓝光播放列表识别，改善繁简搜索及海报信息。 Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与高光细节在确认后于下次播放生效。HDR10 直通不受影响。媒体库、Emby 和 Roon 各保留最近五个不同的搜索词。 在 Kodi 中显示为 ELEC Hud Monitor。仅限可信局域网的 8766 端口，切勿对外开放。支持 Harmony 和硬件监控。内置频谱仅适用于 CE 21 ARMv7 和 LE 22 x86-64。
+- **Emby** · 12.5.5.8 · 安装主服务后可加装 Video Helper 浏览动态分库。 同一 Emby 项目的多个版本共用播放进度。ISO 另核对版本、碟号及蓝光标题。离线或无法确认片源时保留本机进度。开启后会关闭明斯克修复版续播，避免重复跳转。关闭后沿用 12.5.5 原有的 Emby 续播。 改善剧集续播、跳片头与自动下一集的衔接。智能双线程按速度、码率及缓冲调节，连接不稳时优先保留可用的一线。 适用于 CoreELEC 和 LibreELEC。已在 CE AM6B+ 验证剧集连播，LE 本版只做离线验证。跨设备 ISO 续播及第三方播放器互通仍待实机确认。
   - ⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。
 - **Roon** · 4K 界面及播放列表需 LE、Python 3.10+ 和 Roon Server。填写服务器局域网 IPv4 并在 Roon 授权，更换后重启 Kodi。使用 Harmony 时填写 Hub 地址、设备 ID 及唯一音区名称或 ID。
 - **HDMI Relink** · 停止播放后先做兼容性检查。NUC11 Hades 仅通过只读检查，实际黑屏恢复未验证。
@@ -47,8 +47,8 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.5.1 · 雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。改善 CD2 ISO 續播及切換影片，連按同一項只啟動一次。加強 Emby 動態分庫、多版本及藍光播放清單辨識，改善繁簡搜尋及海報資訊。 Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與高光細節在確認後於下次播放生效。HDR10 直通不受影響。媒體庫、Emby 及 Roon 各保留最近五個不同的搜尋詞。 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
-- **Emby** · RC5 公開測試版 · 先裝主服務，再裝 Video Helper 瀏覽動態分庫。基於 quickmic 12.5.5，與官方共用插件 ID。 支援分段讀取的 HTTP ISO、MKV 可在插件內開啟智能雙線下載及自適應預讀。 修正 Hades 3.0.1 遺失海報、背景、Logo 及人物圖的兼容問題。 播放核心已在 Intel NUC 11（LE）實測，CE 僅完成隔離驗證。其他機型及跨機 ISO 續播仍待驗證。
+- **HUD** · 1.5.2 · 改善劇集詳情及同一 Emby 項目的多版本續播，減少重複跳轉。掛載 ISO 保留原始路徑。連續拖動進度條會合併操作，可立即確認。新增播放階段、選單狀態及錯誤詳情，修正部分裝置無法下載診斷報告。 雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。改善 CD2 ISO 續播及切換影片，連按同一項只啟動一次。加強 Emby 動態分庫、多版本及藍光播放清單辨識，改善繁簡搜尋及海報資訊。 Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與高光細節在確認後於下次播放生效。HDR10 直通不受影響。媒體庫、Emby 及 Roon 各保留最近五個不同的搜尋詞。 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
+- **Emby** · 12.5.5.8 · 安裝主服務後可加裝 Video Helper 瀏覽動態分庫。 同一 Emby 項目的多個版本共用播放進度。ISO 另核對版本、碟號及藍光標題。離線或無法確認片源時保留本機進度。開啟後會關閉明斯克修復版續播，避免重複跳轉。關閉後沿用 12.5.5 原有的 Emby 續播。 改善劇集續播、跳片頭與自動下一集的銜接。智能雙線程按速度、碼率及緩衝調節，連線不穩時優先保留可用的一線。 適用於 CoreELEC 和 LibreELEC。已在 CE AM6B+ 驗證劇集連播，LE 本版只做離線驗證。跨機 ISO 續播及第三方播放器互通仍待實機確認。
   - ⚠️ 留意 115 網盤並發連線上限，同一帳戶同時進行多項下載或播放可能互相佔線。
 - **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
 - **HDMI Relink** · 停止播放後先做相容性檢查。NUC11 Hades 僅通過只讀檢查，實際黑屏恢復未驗證。
@@ -66,11 +66,11 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Media
 
-**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.5.1<br>
-[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.1.zip)
+**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.5.2<br>
+[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.2.zip)
 
-**[Emby NextGen](https://jk0666.github.io/repository.jk0666/Emby-NextGen-CE-LE.html)** · 12.5.5.7~rc5 · RC5 public test build
-[Playback modes](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/previews/rc5-playback.png) · [Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.7~rc5.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
+**[Emby NextGen](https://jk0666.github.io/repository.jk0666/Emby-NextGen-CE-LE.html)** · 12.5.5.8
+[RC5 playback modes](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/previews/rc5-playback.png) · [Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.8.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
 
 **[Roon Remote for Kodi](https://github.com/JK0666/Roon-Remote-for-Kodi)** · 0.2.2  
 [LibreELEC ↓](https://jk0666.github.io/repository.jk0666/plugin.audio.roon/plugin.audio.roon-0.2.2.zip)
@@ -85,8 +85,8 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Add-on notes
 
-- **HUD** · 1.5.1 · HUD identifies the active output on systems with integrated and NVIDIA graphics. GPU and NVDEC loads are shown separately. Unavailable readings show “—”. Improves CD2 ISO resume and switching videos. Repeated taps share the same pending request. Improves Emby dynamic library, edition and Blu-ray playlist matching, Chinese search and poster details. On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights or HDR10 brightness and highlight detail for the next playback. HDR10 passthrough bypasses mapping. Library, Emby and Roon each remember the last five distinct searches. Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
-- **Emby** · RC5 public test build · Install the service before Video Helper for dynamic libraries. Based on [quickmic’s 12.5.5](https://github.com/MediaBrowser/plugin.video.emby) and shares its add-on ID. For HTTP ISO and MKV sources that support byte ranges, you can enable dual connections and adaptive read-ahead in the add-on. Fixes missing posters, backgrounds, logos and portraits on Hades 3.0.1. Playback code tested on Intel NUC 11 (LE). CE was tested in isolation only. Other devices and cross-device ISO resume remain unverified.
+- **HUD** · 1.5.2 · Improved episode details and shared Emby resume across versions. Preserves mounted ISO paths and combines successive seeks with an option to confirm immediately. Shows playback stages, menus and errors. Fixed diagnostic downloads on affected devices. HUD identifies the active output on systems with integrated and NVIDIA graphics. GPU and NVDEC loads are shown separately. Unavailable readings show “—”. Improves CD2 ISO resume and switching videos. Repeated taps share the same pending request. Improves Emby dynamic library, edition and Blu-ray playlist matching, Chinese search and poster details. On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights or HDR10 brightness and highlight detail for the next playback. HDR10 passthrough bypasses mapping. Library, Emby and Roon each remember the last five distinct searches. Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
+- **Emby** · 12.5.5.8 · Install the service first, then Video Helper for dynamic libraries. Versions of the same Emby item share playback progress. ISO resume also checks the edition, disc and Blu-ray title. Progress stays local when offline or the source is uncertain. Enabling this turns off the Minsk resume fix to avoid duplicate seeks. Disable it to restore original Emby resume (12.5.5). Improved episode resume, intro skipping and autoplay. Smart dual connections adapt to throughput, bitrate and available buffer, keeping a working connection when the other stalls. For CoreELEC and LibreELEC. Episode transitions tested on CE AM6B+. Offline checks only for this LE build. Cross-device ISO resume and third-party players still need device testing.
   - ⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections.
 - **Roon** · The 4K interface and playlists require LE, Python 3.10+ and Roon Server. Configure your own server LAN IPv4 and approve the extension in Roon. Restart Kodi after switching servers. Harmony needs a hub address, device ID and unique zone name or ID.
 - **HDMI Relink** · Stop playback and check compatibility. Only read-only checks passed on NUC11 Hades. Black screen recovery remains unverified.

@@ -594,5 +594,61 @@
   "支援 CoreELEC 及 LibreELEC，按驅動提供讀數。本版以 CE／LE 副本及 790 Pro 雙顯卡診斷資料驗證，RTX 5060 顯卡塢尚待實機確認。": [
     "支持 CoreELEC 及 LibreELEC，按驱动提供读数。本版使用 CE／LE 副本及 790 Pro 双显卡诊断数据验证，RTX 5060 显卡坞尚待实机确认。",
     "Supports CoreELEC and LibreELEC. Readings depend on driver support. Tested with CE and LE copies and 790 Pro diagnostic data. Live RTX 5060 dock testing is pending."
+  ],
+  "正式版": [
+    "正式版",
+    "Release"
+  ],
+  "智能雙線程、Emby 同步續播及 ISO 原盤": [
+    "智能双线程、Emby 同步续播及 ISO 原盘",
+    "Smart dual connections, shared Emby progress and Blu-ray ISOs"
+  ],
+  "Hades 3.0 適配版　v1.5.2": [
+    "Hades 3.0 适配版　v1.5.2",
+    "Hades 3.0 support · v1.5.2"
+  ],
+  "舊版播放模式比較（RC5，繁中）": [
+    "旧版播放模式对比（RC5，繁中）",
+    "Earlier playback modes (RC5, Traditional Chinese)"
+  ],
+  "智能雙線程預設關閉，由 Kodi 直接讀取。HTTP MKV 或 ISO 支援分段讀取時可開啟，掛載工具已提供多線下載時建議保持關閉。": [
+    "智能双线程默认关闭，由 Kodi 直接读取。HTTP MKV 或 ISO 支持分段读取时可开启，挂载工具已提供多线下载时建议保持关闭。",
+    "Smart dual connections are off by default. Kodi reads directly. Enable for HTTP MKV or ISO sources supporting byte ranges. Leave off if the mount already downloads in parallel."
+  ],
+  "保留智能直讀、動態分庫及多版本選源，兼容 Hades 3.0.1 的海報、背景、Logo 和人物圖。": [
+    "保留智能直读、动态分库及多版本选源，兼容 Hades 3.0.1 的海报、背景、Logo 和人物图。",
+    "Includes smart direct play, dynamic libraries, version selection and artwork fixes for Hades 3.0.1."
+  ],
+  "ISO 播放後如檔案編號改變，會先核對來源。無法確認時暫緩更新，保留原有記錄。": [
+    "ISO 播放后如文件编号改变，会先核对来源。无法确认时暂缓更新，保留原有记录。",
+    "If the file ID changes after ISO playback, the add-on checks the source before updating. Uncertain matches are left untouched."
+  ],
+  "同一 Emby 項目的多個版本共用播放進度。ISO 另核對版本、碟號及藍光標題。離線或無法確認片源時保留本機進度。開啟後會關閉明斯克修復版續播，避免重複跳轉。關閉後沿用 12.5.5 原有的 Emby 續播。": [
+    "同一 Emby 项目的多个版本共用播放进度。ISO 另核对版本、碟号及蓝光标题。离线或无法确认片源时保留本机进度。开启后会关闭明斯克修复版续播，避免重复跳转。关闭后沿用 12.5.5 原有的 Emby 续播。",
+    "Versions of the same Emby item share playback progress. ISO resume also checks the edition, disc and Blu-ray title. Progress stays local when offline or the source is uncertain. Enabling this turns off the Minsk resume fix to avoid duplicate seeks. Disable it to restore original Emby resume (12.5.5)."
+  ],
+  "改善劇集續播、跳片頭與自動下一集的銜接。智能雙線程按速度、碼率及緩衝調節，連線不穩時優先保留可用的一線。": [
+    "改善剧集续播、跳片头与自动下一集的衔接。智能双线程按速度、码率及缓冲调节，连接不稳时优先保留可用的一线。",
+    "Improved episode resume, intro skipping and autoplay. Smart dual connections adapt to throughput, bitrate and available buffer, keeping a working connection when the other stalls."
+  ],
+  "適用於 CoreELEC 和 LibreELEC。已在 CE AM6B+ 驗證劇集連播，LE 本版只做離線驗證。跨機 ISO 續播及第三方播放器互通仍待實機確認。": [
+    "适用于 CoreELEC 和 LibreELEC。已在 CE AM6B+ 验证剧集连播，LE 本版只做离线验证。跨设备 ISO 续播及第三方播放器互通仍待实机确认。",
+    "For CoreELEC and LibreELEC. Episode transitions tested on CE AM6B+. Offline checks only for this LE build. Cross-device ISO resume and third-party players still need device testing."
+  ],
+  "改善劇集詳情及同一 Emby 項目的多版本續播，減少重複跳轉。掛載 ISO 保留原始路徑。連續拖動進度條會合併操作，可立即確認。新增播放階段、選單狀態及錯誤詳情，修正部分裝置無法下載診斷報告。": [
+    "改善剧集详情及同一 Emby 项目的多版本续播，减少重复跳转。挂载 ISO 保留原始路径。连续拖动进度条会合并操作，可立即确认。新增播放阶段、菜单状态及错误详情，修正部分设备无法下载诊断报告。",
+    "Improved episode details and shared Emby resume across versions. Preserves mounted ISO paths and combines successive seeks with an option to confirm immediately. Shows playback stages, menus and errors. Fixed diagnostic downloads on affected devices."
+  ],
+  "已在 CE AM6B+ 驗證 SMB ISO 及劇集連播，LE 本版只做離線驗證。CD2 長檔名以模擬路徑驗證，原裝置仍待確認。": [
+    "已在 CE AM6B+ 验证 SMB ISO 及剧集连播，LE 本版只做离线验证。CD2 长文件名以模拟路径验证，原设备仍待确认。",
+    "Tested SMB ISO and episode transitions on CE AM6B+. Offline checks only for this LE build. Long CD2 filenames were simulated and still need testing on the affected device."
+  ],
+  "雙顯卡辨識及媒體庫搜尋改進。": [
+    "双显卡识别及媒体库搜索改进。",
+    "Improved dual GPU detection and library search."
+  ],
+  "下載 12.5.5.7~rc5.2": [
+    "下载 12.5.5.7~rc5.2",
+    "Download 12.5.5.7~rc5.2"
   ]
 }

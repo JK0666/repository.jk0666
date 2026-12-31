@@ -85,11 +85,10 @@ def metadata(a, out):
         for lang, label, note in zip(LANGS, labels, updates[aid]):
             desc = m.find(f"description[@lang='{lang}']")
             body = desc.text or ""
-            if aid == HUD and a.get("version") == "1.5.1":
-                # HUD includes these changes in both metadata fields. Keep the platform note.
-                intro, sep, features = body.partition("\n\n1.5.1\n")
-                if sep:
-                    body = intro + "\n" + features.splitlines()[-1]
+            if aid == HUD and a.get("version") == "1.5.2":
+                # Keep history in the news field and show the current description once.
+                desc.text = (label + " · " + body).strip()
+                continue
             desc.text = (label + " · " + note + "\n" + body).strip()
             summary = m.find(f"summary[@lang='{lang}']")
             if summary is not None:
@@ -136,11 +135,8 @@ def build(out):
             a = ET.fromstring(z.read(manifest))
             aid, v = a.attrib["id"], a.attrib["version"]
             valid(aid in EXPECTED and aid not in seen and v not in RETIRED.get(aid, set()), src)
-            # The RC5 download link is stable. Kodi fetches the exact manifest version.
             canonical = f"{aid}-{v}.zip"
-            rc52 = aid == EMBY and v == "12.5.5.7~rc5.2"
-            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) or rc52, src)
-            valid(src.name == (f"{EMBY}-12.5.5.7~rc5.zip" if rc52 else canonical), src)
+            valid(re.fullmatch(r"[0-9]+(?:\.[0-9]+){2,3}", v) and src.name == canonical, src)
             seen.add(aid)
             for entry in z.infolist():
                 valid(safe(entry.filename).startswith(aid+"/") and (entry.external_attr>>28)!=10,entry.filename)
@@ -150,10 +146,6 @@ def build(out):
             target = out/aid/src.name
             put(target, src.read_bytes())
             digest(target)
-            if src.name != canonical:
-                update = out/aid/canonical
-                put(update, target.read_bytes())
-                digest(update)
             for art in a.findall(".//assets/*"):
                 path = safe(art.text)
                 put(out/aid/path, z.read(aid+"/"+path))
@@ -165,7 +157,7 @@ def build(out):
             metadata(a, out)
             index.append(a)
     # Offer selected downloads separately from the Kodi update index.
-    for aid, version in ((HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
+    for aid, version in ((HUD, "1.5.1"), (HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:
@@ -174,6 +166,15 @@ def build(out):
                   old.get("version") == version, source)
         put(out/aid/previous, source.read_bytes())
         digest(out/aid/previous)
+    # The historical RC5 link distributed RC5.2. Preserve both exact URLs.
+    archive = ROOT / "archive" / f"{EMBY}-12.5.5.7~rc5.zip"
+    with ZipFile(archive) as z:
+        meta = ET.fromstring(z.read(f"{EMBY}/addon.xml"))
+        valid(z.testzip() is None and meta.get("id") == EMBY and
+              meta.get("version") == "12.5.5.7~rc5.2", archive)
+    for alias in (archive.name, f"{EMBY}-12.5.5.7~rc5.2.zip"):
+        put(out/EMBY/alias, archive.read_bytes())
+        digest(out/EMBY/alias)
     valid(seen==EXPECTED,seen)
     put(out/"addons.xml",ET.tostring(index, encoding="utf-8", xml_declaration=True))
     digest(out/"addons.xml")
