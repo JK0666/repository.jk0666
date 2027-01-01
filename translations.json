@@ -710,5 +710,41 @@
   "劇集詳情、跳播及掛載 ISO 播放改進。": [
     "剧集详情、跳播和挂载 ISO 播放改进。",
     "Episode details, seeking and mounted ISO playback improvements."
+  ],
+  "片頭片尾標記、全季跳播及多版本劇集修正": [
+    "片头片尾标记、整季跳播和多版本剧集修复",
+    "Intro and credits markers, season-wide skipping and a fix for merged shows"
+  ],
+  "Kodi 合併多個 Emby 劇集時，會按播放中的單集核對劇集與季別，避免套用錯誤標記。無法確認時保留原有標記。": [
+    "Kodi 合并多个 Emby 剧集时，会根据正在播放的单集核对剧集和季数，避免套用错误标记。无法确认时保留原有标记。",
+    "When Kodi merges several Emby shows, the add-on checks the playing episode to identify the right show and season. If it cannot confirm a match, it leaves existing markers intact."
+  ],
+  "在劇集前 30% 短按已綁定的按鍵，記下片頭結束位置。在最後 30% 短按，記下片尾開始位置。標記儲存在本機，預設全季共用，也可只用於本集。長按並確認即可刪除。": [
+    "在剧集前 30% 短按已绑定的按键，记录片头结束位置。在最后 30% 短按，记录片尾开始位置。标记保存在本机，默认整季共用，也可仅用于本集。长按并确认即可删除。",
+    "Tap the assigned key in the first 30% of an episode to mark the end of the intro or in the last 30% to mark the start of the credits. Markers stay on this device and apply to the season by default. You can limit them to one episode. Hold the key and confirm to delete."
+  ],
+  "標記於下次播放生效。手動模式按 OK 跳過，自動模式可在 3 秒倒數內按 OK 取消。續播優先，已開啟皮膚跳播時由皮膚處理。": [
+    "标记在下次播放时生效。手动模式按 OK 跳过，自动模式可在 3 秒倒计时内按 OK 取消。续播优先，已开启皮肤跳播时由皮肤处理。",
+    "Markers take effect on the next play. Press OK to skip in manual mode or to cancel the three-second countdown in automatic mode. Resume takes priority. If skipping is enabled in your skin, the skin handles it."
+  ],
+  "在「播放加強」設定直讀、預讀、播放進度及片頭片尾跳播。": [
+    "在“播放加强”中设置直读、预读、播放进度和片头片尾跳播。",
+    "Use Playback enhancements to configure direct play, read-ahead, playback progress and intro or credits skipping."
+  ],
+  "CoreELEC 和 LibreELEC 已通過離線升級、重裝及回滾驗證。合併劇集的標記修正已在 Intel LibreELEC 實播驗證，CoreELEC 實播仍待確認。": [
+    "CoreELEC 和 LibreELEC 已通过离线升级、重装和回滚验证。合并剧集的标记修复已在 Intel LibreELEC 实播验证，CoreELEC 实播仍待确认。",
+    "Offline upgrade, reinstall and rollback checks passed on CoreELEC and LibreELEC. The fix for merged shows was tested during playback on Intel LibreELEC. Playback on CoreELEC still needs verification."
+  ],
+  "改善 SMB ISO 重新開機後的續播及藍光播放進度記錄。": [
+    "改善 SMB ISO 重启后的续播和蓝光播放进度记录。",
+    "Improved SMB ISO resume after a restart and Blu-ray progress tracking."
+  ],
+  "下載 12.5.5.8.1": [
+    "下载 12.5.5.8.1",
+    "Download 12.5.5.8.1"
+  ],
+  "播放及續播說明": [
+    "播放和续播说明",
+    "Playback and resume notes"
   ]
 }

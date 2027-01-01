@@ -159,7 +159,7 @@ def build(out):
             metadata(a, out)
             index.append(a)
     # Offer selected downloads separately from the Kodi update index.
-    for aid, version in ((HUD, "1.5.2"), (EMBY, "12.5.5.8"), (HUD, "1.5.1"), (HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
+    for aid, version in ((EMBY, "12.5.5.8.1"), (HUD, "1.5.2"), (EMBY, "12.5.5.8"), (HUD, "1.5.1"), (HUD, "1.5.0"), (HUD, "1.4.3.2"), (EMBY, "12.5.5.2"), (EMBY, "12.5.5.7~rc5.1")):
         previous = f"{aid}-{version}.zip"
         source = ROOT / "archive" / previous
         with ZipFile(source) as z:
