@@ -746,5 +746,45 @@
   "播放及續播說明": [
     "播放和续播说明",
     "Playback and resume notes"
+  ],
+  "功能更新": [
+    "功能更新",
+    "New features"
+  ],
+  "新增 SSD 溫度，只顯示使用中的 Wi-Fi 或 LAN 溫度。": [
+    "新增 SSD 温度，只显示使用中的 Wi-Fi 或 LAN 温度。",
+    "Added SSD temperature and temperature for the active Wi-Fi or Ethernet adapter."
+  ],
+  "監控報告新增 Intel、AMD 記憶體讀寫頻寬和感測器狀態。": [
+    "监控报告新增 Intel、AMD 内存读写带宽和传感器状态。",
+    "Diagnostics now include Intel and AMD memory read and write bandwidth and sensor status."
+  ],
+  "新增 Dolby Vision L1 場景亮度曲線。": [
+    "新增 Dolby Vision L1 场景亮度曲线。",
+    "Added a Dolby Vision L1 scene brightness graph."
+  ],
+  "重要修復": [
+    "重要修复",
+    "Key fixes"
+  ],
+  "修復 Hades 3.1 掉幀、跳幀和部分畫質選項不顯示的問題。": [
+    "修复 Hades 3.1 掉帧、跳帧和部分画质选项不显示的问题。",
+    "Restored dropped and skipped frame counts and missing picture controls on Hades 3.1."
+  ],
+  "修復字幕、音軌和畫質選單在同步時閃爍或跳回舊值的問題。": [
+    "修复字幕、音轨和画质菜单在同步时闪烁或跳回旧值的问题。",
+    "Fixed subtitle, audio and picture menus flickering or reverting during sync."
+  ],
+  "修正 Hades 版本顯示，改善播放失敗提示。": [
+    "修正 Hades 版本显示，改进播放失败提示。",
+    "Corrected Hades version labels and clarified playback errors."
+  ],
+  "支援 Hades 3.0／3.1　v1.6.2": [
+    "支持 Hades 3.0／3.1　v1.6.2",
+    "Hades 3.0 and 3.1 · v1.6.2"
+  ],
+  "新增最近播放記錄，改善多版本影片續播。": [
+    "新增最近播放记录，改进多版本影片续播。",
+    "Added playback history and improved resume for titles with multiple versions."
   ]
 }

@@ -25,7 +25,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.6.0 · 在「播放器」展开「最近播放」，即可查看媒体库、Emby、CD2 和网盘影片的进度。可重播、逐条删除或清空。 手机收到播放状态才会记录。每台主机最多保留 50 条，仅保存在当前浏览器，不会同步到主机。清除网站数据也会删除记录。 已同步和动态分库显示名称。最近播放缺少海报时会显示片名封面。影片有大小信息时保留容量标签。 CD2 未挂载或文件丢失时会提示。无法核实原片源的记录仅供查看。 改善剧集详情及同一 Emby 项目的多版本续播，减少重复跳转。挂载 ISO 保留原始路径。连续拖动进度条会合并操作，可立即确认。新增播放阶段、菜单状态及错误详情，修正部分设备无法下载诊断报告。 双显卡按实际输出识别 NVIDIA 或核显。分开显示 GPU 与 NVDEC 负载，缺少可靠读数时显示「—」。改善 CD2 ISO 续播及切换影片，连按同一项只启动一次。加强 Emby 动态分库、多版本及蓝光播放列表识别，改善繁简搜索及海报信息。 Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与高光细节在确认后于下次播放生效。HDR10 直通不受影响。媒体库、Emby 和 Roon 各保留最近五个不同的搜索词。 在 Kodi 中显示为 ELEC Hud Monitor。仅限可信局域网的 8766 端口，切勿对外开放。支持 Harmony 和硬件监控。内置频谱仅适用于 CE 21 ARMv7 和 LE 22 x86-64。
+- **HUD** · 1.6.2 · 新增 SSD 温度，只显示使用中的 Wi-Fi 或 LAN 温度。 监控报告新增 Intel、AMD 内存读写带宽和传感器状态。 新增 Dolby Vision L1 场景亮度曲线。 修复 Hades 3.1 掉帧、跳帧和部分画质选项不显示的问题。 修复字幕、音轨和画质菜单在同步时闪烁或跳回旧值的问题。 修正 Hades 版本显示，改进播放失败提示。
 - **Emby** · 12.5.5.8.3 · Kodi 合并多个 Emby 剧集时，会根据正在播放的单集核对剧集和季数，避免套用错误标记。无法确认时保留原有标记。 在剧集前 30% 短按已绑定的按键，记录片头结束位置。在最后 30% 短按，记录片尾开始位置。标记保存在本机，默认整季共用，也可仅用于本集。长按并确认即可删除。 标记在下次播放时生效。手动模式按 OK 跳过，自动模式可在 3 秒倒计时内按 OK 取消。续播优先，已开启皮肤跳播时由皮肤处理。 在“播放加强”中设置直读、预读、播放进度和片头片尾跳播。 CoreELEC 和 LibreELEC 已通过离线升级、重装和回滚验证。合并剧集的标记修复已在 Intel LibreELEC 实播验证，CoreELEC 实播仍待确认。 安装主服务后可加装 Video Helper 浏览动态分库。
   - ⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。
 - **Roon** · 4K 界面及播放列表需 LE、Python 3.10+ 和 Roon Server。填写服务器局域网 IPv4 并在 Roon 授权，更换后重启 Kodi。使用 Harmony 时填写 Hub 地址、设备 ID 及唯一音区名称或 ID。
@@ -47,7 +47,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.6.0 · 在「播放器」展開「最近播放」，即可查看媒體庫、Emby、CD2 和網盤影片的進度。可重播、逐筆刪除或清空。 手機收到播放狀態才會記錄。每部主機最多保留 50 筆，只存於這個瀏覽器，不會同步到主機。清除網站資料亦會刪除記錄。 已同步及動態分庫顯示名稱。最近播放缺海報時會顯示片名封面。影片有大小資料時保留容量標籤。 CD2 未掛載或檔案遺失時會提示。未能核實原片源的記錄只供查看。 改善劇集詳情及同一 Emby 項目的多版本續播，減少重複跳轉。掛載 ISO 保留原始路徑。連續拖動進度條會合併操作，可立即確認。新增播放階段、選單狀態及錯誤詳情，修正部分裝置無法下載診斷報告。 雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。改善 CD2 ISO 續播及切換影片，連按同一項只啟動一次。加強 Emby 動態分庫、多版本及藍光播放清單辨識，改善繁簡搜尋及海報資訊。 Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與高光細節在確認後於下次播放生效。HDR10 直通不受影響。媒體庫、Emby 及 Roon 各保留最近五個不同的搜尋詞。 在 Kodi 顯示為 ELEC Hud Monitor。僅限可信內網的 8766 端口，切勿對外開放。支援 Harmony 及硬件監控。隨附頻譜僅適用於 CE 21 ARMv7 和 LE 22 x86-64。
+- **HUD** · 1.6.2 · 新增 SSD 溫度，只顯示使用中的 Wi-Fi 或 LAN 溫度。 監控報告新增 Intel、AMD 記憶體讀寫頻寬和感測器狀態。 新增 Dolby Vision L1 場景亮度曲線。 修復 Hades 3.1 掉幀、跳幀和部分畫質選項不顯示的問題。 修復字幕、音軌和畫質選單在同步時閃爍或跳回舊值的問題。 修正 Hades 版本顯示，改善播放失敗提示。
 - **Emby** · 12.5.5.8.3 · Kodi 合併多個 Emby 劇集時，會按播放中的單集核對劇集與季別，避免套用錯誤標記。無法確認時保留原有標記。 在劇集前 30% 短按已綁定的按鍵，記下片頭結束位置。在最後 30% 短按，記下片尾開始位置。標記儲存在本機，預設全季共用，也可只用於本集。長按並確認即可刪除。 標記於下次播放生效。手動模式按 OK 跳過，自動模式可在 3 秒倒數內按 OK 取消。續播優先，已開啟皮膚跳播時由皮膚處理。 在「播放加強」設定直讀、預讀、播放進度及片頭片尾跳播。 CoreELEC 和 LibreELEC 已通過離線升級、重裝及回滾驗證。合併劇集的標記修正已在 Intel LibreELEC 實播驗證，CoreELEC 實播仍待確認。 安裝主服務後可加裝 Video Helper 瀏覽動態分庫。
   - ⚠️ 留意 115 網盤並發連線上限，同一帳戶同時進行多項下載或播放可能互相佔線。
 - **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
@@ -66,8 +66,8 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Media
 
-**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.6.0<br>
-[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.6.0.zip)
+**[ELEC HUD Remote](https://github.com/JK0666/ELEC-HUD-Remote)** · 1.6.2<br>
+[CoreELEC / LibreELEC ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.6.2.zip)
 
 **[Emby NextGen](https://jk0666.github.io/repository.jk0666/Emby-NextGen-CE-LE.html)** · 12.5.5.8.3
 [RC5 playback modes](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/previews/rc5-playback.png) · [Service ↓](https://jk0666.github.io/repository.jk0666/plugin.service.emby-next-gen/plugin.service.emby-next-gen-12.5.5.8.3.zip) · [Video Helper 10.1.2.1 ↓](https://jk0666.github.io/repository.jk0666/plugin.video.emby-next-gen/plugin.video.emby-next-gen-10.1.2.1.zip)
@@ -85,7 +85,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Add-on notes
 
-- **HUD** · 1.6.0 · Open Recent playback under Player for progress across Kodi, Emby, CD2 and cloud storage. Replay a title, remove an entry or clear the list. History starts when the browser receives playback updates. It keeps 50 entries per host on this browser only. Clearing site data also clears history. Synced and dynamic libraries show their names. Missing posters in recent playback use title cards. File size badges stay visible when available. HUD warns if a CD2 mount or file is missing. History entries without a verified source are view-only. Improved episode details and shared Emby resume across versions. Preserves mounted ISO paths and combines successive seeks with an option to confirm immediately. Shows playback stages, menus and errors. Fixed diagnostic downloads on affected devices. HUD identifies the active output on systems with integrated and NVIDIA graphics. GPU and NVDEC loads are shown separately. Unavailable readings show “—”. Improves CD2 ISO resume and switching videos. Repeated taps share the same pending request. Improves Emby dynamic library, edition and Blu-ray playlist matching, Chinese search and poster details. On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights or HDR10 brightness and highlight detail for the next playback. HDR10 passthrough bypasses mapping. Library, Emby and Roon each remember the last five distinct searches. Listed as ELEC Hud Monitor. Use port 8766 on a trusted LAN only. Keep it off the internet. Includes Harmony and hardware monitoring. Bundled spectrum support targets CE 21 ARMv7 and LE 22 x86-64 only.
+- **HUD** · 1.6.2 · Added SSD temperature and temperature for the active Wi-Fi or Ethernet adapter. Diagnostics now include Intel and AMD memory read and write bandwidth and sensor status. Added a Dolby Vision L1 scene brightness graph. Restored dropped and skipped frame counts and missing picture controls on Hades 3.1. Fixed subtitle, audio and picture menus flickering or reverting during sync. Corrected Hades version labels and clarified playback errors.
 - **Emby** · 12.5.5.8.3 · When Kodi merges several Emby shows, the add-on checks the playing episode to identify the right show and season. If it cannot confirm a match, it leaves existing markers intact. Tap the assigned key in the first 30% of an episode to mark the end of the intro or in the last 30% to mark the start of the credits. Markers stay on this device and apply to the season by default. You can limit them to one episode. Hold the key and confirm to delete. Markers take effect on the next play. Press OK to skip in manual mode or to cancel the three-second countdown in automatic mode. Resume takes priority. If skipping is enabled in your skin, the skin handles it. Use Playback enhancements to configure direct play, read-ahead, playback progress and intro or credits skipping. Offline upgrade, reinstall and rollback checks passed on CoreELEC and LibreELEC. The fix for merged shows was tested during playback on Intel LibreELEC. Playback on CoreELEC still needs verification. Install Video Helper after the main service to browse dynamic libraries.
   - ⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections.
 - **Roon** · The 4K interface and playlists require LE, Python 3.10+ and Roon Server. Configure your own server LAN IPv4 and approve the extension in Roon. Restart Kodi after switching servers. Harmony needs a hub address, device ID and unique zone name or ID.
