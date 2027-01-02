@@ -779,9 +779,9 @@
     "修正 Hades 版本显示，改进播放失败提示。",
     "Corrected Hades version labels and clarified playback errors."
   ],
-  "支援 Hades 最新 3.1 版本　v1.6.2": [
-    "支持 Hades 最新 3.1 版本　v1.6.2",
-    "Supports the latest Hades release (3.1) · v1.6.2"
+  "支援 Hades 最新 3.1 版本　v1.6.3": [
+    "支持 Hades 最新 3.1 版本　v1.6.3",
+    "Supports the latest Hades release (3.1) · v1.6.3"
   ],
   "新增最近播放記錄，改善多版本影片續播。": [
     "新增最近播放记录，改进多版本影片续播。",
@@ -890,5 +890,13 @@
   "輸入 Roon Server 的內網 IPv4 地址，再到 Roon 授權。": [
     "输入 Roon Server 的内网 IPv4 地址，再到 Roon 授权。",
     "Enter the local IPv4 address of your Roon Server, then authorize the extension in Roon."
+  ],
+  "自動偵測感測器，擴充缺失報告": [
+    "自动检测传感器，扩展缺失报告",
+    "Automatic sensor detection and expanded diagnostics"
+  ],
+  "播放失敗時顯示更多錯誤詳情": [
+    "播放失败时显示更多错误详情",
+    "More error details when playback fails"
   ]
 }
