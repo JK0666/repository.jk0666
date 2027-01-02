@@ -786,5 +786,45 @@
   "新增最近播放記錄，改善多版本影片續播。": [
     "新增最近播放记录，改进多版本影片续播。",
     "Added playback history and improved resume for titles with multiple versions."
+  ],
+  "新增": [
+    "新增",
+    "Added"
+  ],
+  "SSD 及使用中網卡溫度": [
+    "SSD 及当前网卡温度",
+    "SSD and active network adapter temperatures"
+  ],
+  "Intel／AMD 記憶體頻寬報告": [
+    "Intel／AMD 内存带宽报告",
+    "Intel and AMD memory bandwidth reports"
+  ],
+  "Dolby Vision 場景亮度曲線": [
+    "Dolby Vision 场景亮度曲线",
+    "Dolby Vision scene brightness graph"
+  ],
+  "修正": [
+    "修复",
+    "Fixed"
+  ],
+  "Hades 3.1 掉幀／跳幀數字缺失": [
+    "Hades 3.1 掉帧／跳帧数字缺失",
+    "Missing dropped and skipped frame counts on Hades 3.1"
+  ],
+  "部分畫質選項消失": [
+    "部分画质选项消失",
+    "Missing picture controls"
+  ],
+  "字幕、音軌、畫質選單閃爍或重設": [
+    "字幕、音轨、画质菜单闪烁或重置",
+    "Subtitle, audio and picture menus flickering or resetting"
+  ],
+  "Hades 版本顯示錯誤": [
+    "Hades 版本显示错误",
+    "Incorrect Hades version"
+  ],
+  "使用說明": [
+    "使用说明",
+    "User guide"
   ]
 }

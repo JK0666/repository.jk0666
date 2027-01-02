@@ -25,7 +25,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.6.2 · 新增 SSD 温度，只显示使用中的 Wi-Fi 或 LAN 温度。 监控报告新增 Intel、AMD 内存读写带宽和传感器状态。 新增 Dolby Vision L1 场景亮度曲线。 修复 Hades 3.1 掉帧、跳帧和部分画质选项不显示的问题。 修复字幕、音轨和画质菜单在同步时闪烁或跳回旧值的问题。 修正 Hades 版本显示，改进播放失败提示。
+- **HUD** · 1.6.2 · **新增** SSD 与网卡温度、内存带宽报告、DV 亮度曲线。 **修复** 帧数缺失、画质选项消失、菜单闪烁及版本显示错误。
 - **Emby** · 12.5.5.8.3 · Kodi 合并多个 Emby 剧集时，会根据正在播放的单集核对剧集和季数，避免套用错误标记。无法确认时保留原有标记。 在剧集前 30% 短按已绑定的按键，记录片头结束位置。在最后 30% 短按，记录片尾开始位置。标记保存在本机，默认整季共用，也可仅用于本集。长按并确认即可删除。 标记在下次播放时生效。手动模式按 OK 跳过，自动模式可在 3 秒倒计时内按 OK 取消。续播优先，已开启皮肤跳播时由皮肤处理。 在“播放加强”中设置直读、预读、播放进度和片头片尾跳播。 CoreELEC 和 LibreELEC 已通过离线升级、重装和回滚验证。合并剧集的标记修复已在 Intel LibreELEC 实播验证，CoreELEC 实播仍待确认。 安装主服务后可加装 Video Helper 浏览动态分库。
   - ⚠️ 留意 115 网盘并发连接上限，同一账户同时进行多项下载或播放可能互相占线。
 - **Roon** · 4K 界面及播放列表需 LE、Python 3.10+ 和 Roon Server。填写服务器局域网 IPv4 并在 Roon 授权，更换后重启 Kodi。使用 Harmony 时填写 Hub 地址、设备 ID 及唯一音区名称或 ID。
@@ -47,7 +47,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ### 插件提示
 
-- **HUD** · 1.6.2 · 新增 SSD 溫度，只顯示使用中的 Wi-Fi 或 LAN 溫度。 監控報告新增 Intel、AMD 記憶體讀寫頻寬和感測器狀態。 新增 Dolby Vision L1 場景亮度曲線。 修復 Hades 3.1 掉幀、跳幀和部分畫質選項不顯示的問題。 修復字幕、音軌和畫質選單在同步時閃爍或跳回舊值的問題。 修正 Hades 版本顯示，改善播放失敗提示。
+- **HUD** · 1.6.2 · **新增** SSD 與網卡溫度、記憶體頻寬報告、DV 亮度曲線。 **修正** 幀數缺失、畫質選項消失、選單閃爍及版本顯示錯誤。
 - **Emby** · 12.5.5.8.3 · Kodi 合併多個 Emby 劇集時，會按播放中的單集核對劇集與季別，避免套用錯誤標記。無法確認時保留原有標記。 在劇集前 30% 短按已綁定的按鍵，記下片頭結束位置。在最後 30% 短按，記下片尾開始位置。標記儲存在本機，預設全季共用，也可只用於本集。長按並確認即可刪除。 標記於下次播放生效。手動模式按 OK 跳過，自動模式可在 3 秒倒數內按 OK 取消。續播優先，已開啟皮膚跳播時由皮膚處理。 在「播放加強」設定直讀、預讀、播放進度及片頭片尾跳播。 CoreELEC 和 LibreELEC 已通過離線升級、重裝及回滾驗證。合併劇集的標記修正已在 Intel LibreELEC 實播驗證，CoreELEC 實播仍待確認。 安裝主服務後可加裝 Video Helper 瀏覽動態分庫。
   - ⚠️ 留意 115 網盤並發連線上限，同一帳戶同時進行多項下載或播放可能互相佔線。
 - **Roon** · 4K 介面及播放清單需 LE、Python 3.10+ 和 Roon Server。填寫伺服器內網 IPv4 並在 Roon 授權，更換後重啟 Kodi。選用 Harmony 時填寫 Hub 地址、裝置 ID 和唯一音區名稱或 ID。
@@ -85,7 +85,7 @@ https://jk0666.github.io/repository.jk0666/
 
 ## Add-on notes
 
-- **HUD** · 1.6.2 · Added SSD temperature and temperature for the active Wi-Fi or Ethernet adapter. Diagnostics now include Intel and AMD memory read and write bandwidth and sensor status. Added a Dolby Vision L1 scene brightness graph. Restored dropped and skipped frame counts and missing picture controls on Hades 3.1. Fixed subtitle, audio and picture menus flickering or reverting during sync. Corrected Hades version labels and clarified playback errors.
+- **HUD** · 1.6.2 · **Added** SSD and network temperatures, memory bandwidth reports and DV brightness graphs. **Fixed** missing frame counts and picture controls, menu flicker and incorrect version labels.
 - **Emby** · 12.5.5.8.3 · When Kodi merges several Emby shows, the add-on checks the playing episode to identify the right show and season. If it cannot confirm a match, it leaves existing markers intact. Tap the assigned key in the first 30% of an episode to mark the end of the intro or in the last 30% to mark the start of the credits. Markers stay on this device and apply to the season by default. You can limit them to one episode. Hold the key and confirm to delete. Markers take effect on the next play. Press OK to skip in manual mode or to cancel the three-second countdown in automatic mode. Resume takes priority. If skipping is enabled in your skin, the skin handles it. Use Playback enhancements to configure direct play, read-ahead, playback progress and intro or credits skipping. Offline upgrade, reinstall and rollback checks passed on CoreELEC and LibreELEC. The fix for merged shows was tested during playback on Intel LibreELEC. Playback on CoreELEC still needs verification. Install Video Helper after the main service to browse dynamic libraries.
   - ⚠️ 115 limits simultaneous connections. Downloads and streams on the same account can compete for available connections.
 - **Roon** · The 4K interface and playlists require LE, Python 3.10+ and Roon Server. Configure your own server LAN IPv4 and approve the extension in Roon. Restart Kodi after switching servers. Harmony needs a hub address, device ID and unique zone name or ID.
